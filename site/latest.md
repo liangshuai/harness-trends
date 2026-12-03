@@ -61,13 +61,13 @@
 
 6）DeepMind 12-02博客：用agents加形式化验证发现更快的量子算法；形式化验证在agent工作流中的价值再获顶流实验室背书，可纳入质量层候选（来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ ）
 
-7）Show HN 12-02：Truss，为agent编写软件而优化的编程语言（finiteloop）；「agent友好语言」成新赛道，建议关注其与现有工具链的互操作能力（来源：https://github.com/finiteloop/truss ）
+7）Qoder（原通义灵码）11月获世界互联网大会领先科技奖（乌镇）；上线9个月全球用户超500万、企业营收占比超70%，国内AI编程商业化进度可对标（来源：https://developer.aliyun.com/article/1793365 ）
 
 8）安全厂商11-28报告Hugging Face上带恶意代码的GGUF模型已致2400人中招（HN 323分）；模型供应链安全应纳入底座的模型准入检查项（来源：https://malspark.com/blog/malicious-gguf-models-hugging-face/ ）
 
-9）Advent of Code 2026于12-01开跑（HN 762分）：编码agent的年度公开练兵场，可借用其题集做多引擎横评与版本回归的现成基准（来源：https://adventofcode.com/2026 ）
+9）阿里云与亚马逊同日发布AI Agent编程基础设施，国内云厂与AWS在agent编程底座正面对位；多云选型建议同时评估企业级安全与SDK成熟度（来源：https://developer.aliyun.com/article/1792808 ）
 
-10）SessionGraph 11-27上线：把全部编码agent会话可视化为一张交互图（Show HN 81分）；会话资产管理工具开始成型的信号，可评估接入自有机型（来源：https://sessiongraph.ai/ ）
+10）阿里云12-02在上海办「码上2027」嘉年华并发布Qoder QBot：一句话目标即动态组织多Bot分工交付、7×24在线；建议对标其多Bot编排与验收机制（来源：https://developer.aliyun.com/article/1792994 ）
 
 ## 五、口径与来源
 
