@@ -1,7 +1,7 @@
 {
-  "id": "2026-12-02_20261203T231118Z",
+  "id": "2026-12-02_20261203T235206Z",
   "method_version": "0.1.0",
-  "generated_at": "2026-12-03T23:11:18.695116+00:00",
+  "generated_at": "2026-12-03T23:52:06.301725+00:00",
   "collection_signature": "8d841ee8e638160efd6834bdf8f03f1d5b860024e85b95f6b35431d79bde4be7",
   "settlement_note": "",
   "npm_mode": "daily-sum",
@@ -52216,7 +52216,7 @@
       "name": "DSH历史披露",
       "as_of": "2026-11-04",
       "source": "https://i.ifeng.com/c/8xp20MhJRe4",
-      "checked_at": "2026-12-03T23:11:21.067527+00:00",
+      "checked_at": "2026-12-03T23:52:08.593937+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "50e0d32040e2d57bdf08cbfc1e320416cc44f38db25d1fe19ccb1d3c664ad226"
@@ -52225,7 +52225,7 @@
       "name": "codex历史校准",
       "as_of": "2026-06-02",
       "source": "https://openai.com/index/codex-for-knowledge-work/",
-      "checked_at": "2026-12-03T23:11:21.068563+00:00",
+      "checked_at": "2026-12-03T23:52:08.594984+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "cb3444b92dce95ac8b19141be255f3c86cc6864e86442fb02b2b73829d327645"
@@ -52234,7 +52234,7 @@
       "name": "claude历史校准",
       "as_of": "2026-02-12",
       "source": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-      "checked_at": "2026-12-03T23:11:21.070109+00:00",
+      "checked_at": "2026-12-03T23:52:08.596537+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "56cc36bd383dd9743c3e0e430c6798c3ab311ff81e2ff41894e6e47ac7e6b7df"
@@ -52253,7 +52253,7 @@
       "as_of": "2026-10-07",
       "source": "https://x.com/thsottiaux/status/2107913674593644711",
       "source_type": "OpenAI团队成员Tibo原帖",
-      "checked_at": "2026-12-03T23:11:21.070809+00:00",
+      "checked_at": "2026-12-03T23:52:08.597242+00:00",
       "status": "source_verified",
       "text": "Day 3/ The big one is GPT-6 in Chat, but today is also a little celebration day with a new high of 40M active users across Codex and ChatGPT Work. Loading a banked reset in everyone's paid accounts. See you again tomorrow! https://t.co/mHSI0PbWfe",
       "author": "Tibo",
@@ -52271,7 +52271,7 @@
       "as_of": "2026-10-07",
       "source": "https://x.com/petergostev/status/2107962371109167223",
       "source_type": "第三方转述，非独立新增用户量",
-      "checked_at": "2026-12-03T23:11:21.071077+00:00",
+      "checked_at": "2026-12-03T23:52:08.597507+00:00",
       "status": "source_verified",
       "text": "Codex & Work reached 40m weekly active users - more or less on trend from the previous milestones. If this trend continues, they will reach c.70m by the end of the year and c.100m by the end of March '27. Hope they have more compute coming. https://t.co/J3YSKuKngc pic.twitter.com/AjgDUZGl6l",
       "author": "Peter Gostev",
@@ -52318,7 +52318,7 @@
   },
   "plugin_rankings": {
     "version": 1,
-    "collected_at": "2026-12-03T23:11:21.075650+00:00",
+    "collected_at": "2026-12-03T23:52:08.602067+00:00",
     "products": {
       "claude": {
         "name": "Claude Code",
@@ -53092,9 +53092,9 @@
         ]
       },
       {
-        "text": "Show HN 12-02：Truss，为agent编写软件而优化的编程语言（finiteloop）；「agent友好语言」成新赛道，建议关注其与现有工具链的互操作能力",
+        "text": "Qoder（原通义灵码）11月获世界互联网大会领先科技奖（乌镇）；上线9个月全球用户超500万、企业营收占比超70%，国内AI编程商业化进度可对标",
         "sources": [
-          "https://github.com/finiteloop/truss"
+          "https://developer.aliyun.com/article/1793365"
         ]
       },
       {
@@ -53104,15 +53104,15 @@
         ]
       },
       {
-        "text": "Advent of Code 2026于12-01开跑（HN 762分）：编码agent的年度公开练兵场，可借用其题集做多引擎横评与版本回归的现成基准",
+        "text": "阿里云与亚马逊同日发布AI Agent编程基础设施，国内云厂与AWS在agent编程底座正面对位；多云选型建议同时评估企业级安全与SDK成熟度",
         "sources": [
-          "https://adventofcode.com/2026"
+          "https://developer.aliyun.com/article/1792808"
         ]
       },
       {
-        "text": "SessionGraph 11-27上线：把全部编码agent会话可视化为一张交互图（Show HN 81分）；会话资产管理工具开始成型的信号，可评估接入自有机型",
+        "text": "阿里云12-02在上海办「码上2027」嘉年华并发布Qoder QBot：一句话目标即动态组织多Bot分工交付、7×24在线；建议对标其多Bot编排与验收机制",
         "sources": [
-          "https://sessiongraph.ai/"
+          "https://developer.aliyun.com/article/1792994"
         ]
       }
     ]
@@ -63381,13 +63381,13 @@
   "requests": [
     {
       "url": "https://api.npmjs.org/downloads/point/2026-12-02/@openai%2Fcodex",
-      "fetched_unix": 1796339479.71311,
+      "fetched_unix": 1796341927.3238559,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://api.npmjs.org/downloads/point/2026-12-02/@anthropic-ai%2Fclaude-code",
-      "fetched_unix": 1796339480.694596,
+      "fetched_unix": 1796341928.222838,
       "status": 200,
       "has_next": false
     },
@@ -63416,12 +63416,6 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Aqua-123/pstack-for-codex/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338676.352361,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/Devin-AXIS/jev-dsh-decision/main/.codex-plugin/plugin.json",
       "fetched_unix": 1796338676.3387609,
       "status": 404,
@@ -63434,14 +63428,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338676.405068,
+      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338677.589183,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338677.589183,
+      "url": "https://raw.githubusercontent.com/Aqua-123/pstack-for-codex/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338676.352361,
       "status": 200,
       "has_next": false
     },
@@ -63452,38 +63446,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/morluto/generate-social-preview/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338676.399169,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Aqua-123/pstack-for-codex/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338677.3087869,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/marmbiz/humanizer-de/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338677.33147,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.332362,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.3455858,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/smnandre/symfony-ux-skills/main/.codex-plugin/plugin.json",
       "fetched_unix": 1796338676.7081962,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338676.405068,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/morluto/generate-social-preview/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338676.399169,
       "status": 200,
       "has_next": false
     },
@@ -63494,8 +63470,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/morluto/generate-social-preview/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338677.40539,
+      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.332362,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/marmbiz/humanizer-de/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338677.33147,
       "status": 200,
       "has_next": false
     },
@@ -63506,8 +63488,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.522272,
+      "url": "https://raw.githubusercontent.com/Aqua-123/pstack-for-codex/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338677.3087869,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338677.376414,
       "status": 200,
       "has_next": false
     },
@@ -63518,20 +63506,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.287435,
+      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.5034418,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338677.376414,
+      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.3455858,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.5034418,
+      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.287435,
       "status": 404,
       "has_next": false
     },
@@ -63542,14 +63530,44 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/morluto/generate-social-preview/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338677.40539,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.390081,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.7645729,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fatihguner/foreman/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338678.7005608,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.agents/plugins/marketplace.json",
       "fetched_unix": 1796338679.235809,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.7645729,
+      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.469663,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.386486,
       "status": 200,
       "has_next": false
     },
@@ -63560,14 +63578,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.390081,
+      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.522272,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/fatihguner/foreman/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338678.7005608,
+      "url": "https://raw.githubusercontent.com/fatihguner/foreman/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.687099,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.736753,
       "status": 200,
       "has_next": false
     },
@@ -63584,32 +63608,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338680.5218089,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.386486,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.469663,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.881013,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.736753,
+      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/plugins/worker-rights-cn/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338680.464448,
       "status": 200,
       "has_next": false
     },
@@ -63620,51 +63620,27 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1796338680.5218089,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338679.881013,
+      "status": 404,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/petekp/inbox/main/.codex-plugin/plugin.json",
       "fetched_unix": 1796338680.666972,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/petekp/inbox/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338681.990294,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/serpro69/agentstakk/master/.codex-plugin/plugin.json",
       "fetched_unix": 1796338680.6541529,
       "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/fatihguner/foreman/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338679.687099,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/plugins/worker-rights-cn/.codex-plugin/plugin.json",
-      "fetched_unix": 1796338680.464448,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338681.4839091,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338681.551142,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/serpro69/agentstakk/master/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338681.644831,
-      "status": 200,
       "has_next": false
     },
     {
@@ -63686,20 +63662,44 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338681.4839091,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/petekp/inbox/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338681.990294,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/nykooi1/vibe-wise/main/.agents/plugins/marketplace.json",
       "fetched_unix": 1796338681.7132611,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/svy04/ballast/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338682.024554,
+      "url": "https://raw.githubusercontent.com/matlab/matlab-agentic-toolkit/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338682.426843,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/matlab/matlab-agentic-toolkit/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1796338682.426843,
+      "url": "https://raw.githubusercontent.com/serpro69/agentstakk/master/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338681.644831,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338681.551142,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/svy04/ballast/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1796338682.024554,
       "status": 404,
       "has_next": false
     },
@@ -63776,14 +63776,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.667714,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
+      "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.683706,
+      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.667714,
       "status": 200,
       "has_next": false
     },
@@ -63800,56 +63800,26 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.889073,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338701.646142,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/marketplace.json",
       "fetched_unix": 1796338701.7070642,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.667714,
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.683706,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338701.6822112,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.889073,
+      "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.939994,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338701.631764,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338702.0901709,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338701.6173592,
       "status": 200,
       "has_next": false
     },
@@ -63866,20 +63836,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.6504052,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.683706,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338701.6173592,
+      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.939994,
       "status": 200,
       "has_next": false
     },
@@ -63890,8 +63848,26 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338701.9325519,
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338701.6822112,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338701.631764,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338701.646142,
       "status": 200,
       "has_next": false
     },
@@ -63902,26 +63878,56 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338702.8447092,
-      "status": 404,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/documentation-standards/.claude-plugin/plugin.json",
       "fetched_unix": 1796338703.165749,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338702.581268,
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.683706,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338702.0901709,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.6504052,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338701.9325519,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.667714,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/start/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338703.106941,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/code-documentation/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338704.101334,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.939994,
       "status": 200,
       "has_next": false
     },
@@ -63932,8 +63938,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.939994,
+      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338702.8447092,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338703.729354,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/start/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338703.106941,
       "status": 200,
       "has_next": false
     },
@@ -63941,6 +63959,48 @@
       "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
       "fetched_unix": 1796338700.620538,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/debugging-toolkit/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338705.064735,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338702.581268,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338702.595573,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338703.602415,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338703.8337338,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338704.090189,
+      "status": 200,
       "has_next": false
     },
     {
@@ -63956,32 +64016,32 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338703.8337338,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/git-pr-workflows/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.020509,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/code-documentation/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338704.101334,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338703.602415,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338704.090189,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
+      "status": 404,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/plugin.json",
       "fetched_unix": 1796338702.648962,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338703.094315,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338704.6839979,
       "status": 404,
       "has_next": false
     },
@@ -63992,32 +64052,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338703.729354,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/finder/.claude-plugin/plugin.json",
       "fetched_unix": 1796338704.999638,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/debugging-toolkit/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338705.064735,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/plugin/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338704.953098,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338702.595573,
       "status": 200,
       "has_next": false
     },
@@ -64028,8 +64064,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338703.094315,
+      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/plugin/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338704.953098,
       "status": 200,
       "has_next": false
     },
@@ -64040,33 +64076,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338703.64627,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/operating-kit/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.9869928,
       "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338704.6839979,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338705.053931,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
       "has_next": false
     },
     {
@@ -64076,14 +64088,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/git-pr-workflows/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.020509,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/claude-code-plugin/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338704.625601,
+      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338703.64627,
       "status": 200,
       "has_next": false
     },
@@ -64094,9 +64100,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338705.622028,
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338705.053931,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338700.620538,
+      "status": 404,
       "has_next": false
     },
     {
@@ -64106,38 +64118,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/plugin/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338705.214797,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338706.5789561,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338706.0626738,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/operating-kit/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.9869928,
+      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338705.622028,
       "status": 200,
       "has_next": false
     },
@@ -64148,20 +64130,26 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.155333,
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338706.0626738,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338700.620538,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/claude-code-plugin/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338704.625601,
+      "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/commands/trading-ideas/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.7259772,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338707.9617019,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/plugin/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338705.214797,
       "status": 200,
       "has_next": false
     },
@@ -64172,8 +64160,38 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338707.9617019,
+      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.155333,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/commands/trading-ideas/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.7259772,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338706.5789561,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.006995,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cth9191/animate/main/plugins/animate/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338707.6661649,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/frontend-mobile-development/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338708.9206772,
       "status": 200,
       "has_next": false
     },
@@ -64190,20 +64208,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.006995,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338707.539857,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338707.305092,
+      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338707.0000079,
       "status": 200,
       "has_next": false
     },
@@ -64214,21 +64220,33 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/frontend-mobile-development/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338708.9206772,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338707.6936011,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338707.305092,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/cth9191/animate/main/plugins/animate/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338707.6661649,
+      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338706.006995,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338707.0000079,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/full-stack-orchestration/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338709.8851929,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338707.539857,
+      "status": 404,
       "has_next": false
     },
     {
@@ -64238,9 +64256,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338707.6936011,
+      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338708.331106,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/.claude-plugin/marketplace.json",
+      "fetched_unix": 1796338708.7203321,
+      "status": 200,
       "has_next": false
     },
     {
@@ -64250,8 +64274,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/mankidev/antialgorithm/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338706.006995,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/unit-testing/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338711.12339,
       "status": 200,
       "has_next": false
     },
@@ -64268,44 +64292,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338708.331106,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/full-stack-orchestration/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338709.8851929,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/.claude-plugin/marketplace.json",
-      "fetched_unix": 1796338708.7203321,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context-memory/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338710.308168,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/unit-testing/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338711.12339,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/connect-apps/.claude-plugin/plugin.json",
       "fetched_unix": 1796338709.903999,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/documentation-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338711.494175,
       "status": 200,
       "has_next": false
     },
@@ -64316,26 +64304,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/frontend-design/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338710.959092,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/lyra/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338712.4875011,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/artifacts-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338711.9534578,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-codebase/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338713.470792,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context-memory/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338710.308168,
       "status": 200,
       "has_next": false
     },
@@ -64346,14 +64316,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/theme-factory/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338712.972255,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/frontend-design/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338710.959092,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-claudemd/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338714.458772,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/documentation-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338711.494175,
       "status": 200,
       "has_next": false
     },
@@ -64364,14 +64334,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/canvas-design/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338713.9611552,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/artifacts-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338711.9534578,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ultrathink/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338715.4486122,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/lyra/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338712.4875011,
       "status": 200,
       "has_next": false
     },
@@ -64382,20 +64352,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/senior-frontend/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338714.9583201,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/theme-factory/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338712.972255,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-review/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338716.449687,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/frontend-developer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338715.9513779,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-codebase/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338713.470792,
       "status": 200,
       "has_next": false
     },
@@ -64406,14 +64370,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/refractor/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338717.430423,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/canvas-design/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338713.9611552,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/commit/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338716.931853,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-claudemd/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338714.458772,
       "status": 200,
       "has_next": false
     },
@@ -64424,14 +64388,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-review-assistant/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338718.404628,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/senior-frontend/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338714.9583201,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/create-pr/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338717.918418,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ultrathink/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338715.4486122,
       "status": 200,
       "has_next": false
     },
@@ -64442,14 +64406,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-detective/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338719.5595121,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/frontend-developer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338715.9513779,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/pr-review/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338718.8832839,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-review/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338716.449687,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/commit/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338716.931853,
       "status": 200,
       "has_next": false
     },
@@ -64460,14 +64430,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/audit/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338720.5662239,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/changelog-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338719.879534,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/refractor/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338717.430423,
       "status": 200,
       "has_next": false
     },
@@ -64478,14 +64442,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/plan/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338721.5554318,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/create-pr/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338717.918418,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/ship/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338721.019028,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-review-assistant/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338718.404628,
       "status": 200,
       "has_next": false
     },
@@ -64496,20 +64460,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/claude-desktop-extension/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338722.54378,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/pr-review/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338718.8832839,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/code-review/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338722.0207832,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/optimize/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338723.512774,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-detective/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338719.5595121,
       "status": 200,
       "has_next": false
     },
@@ -64520,14 +64478,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/test-writer-fixer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338722.9993129,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/changelog-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338719.879534,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/commit/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338724.500598,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/audit/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338720.5662239,
       "status": 200,
       "has_next": false
     },
@@ -64538,20 +64496,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/debugger/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338724.024796,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/ship/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338721.019028,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/explore/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338725.485116,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/plan/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338721.5554318,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/bug-fix/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338725.017332,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/code-review/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338722.0207832,
       "status": 200,
       "has_next": false
     },
@@ -64562,14 +64520,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/generate-api-docs/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338726.4688792,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/test-writer-fixer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338722.9993129,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/backend-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338726.173399,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/claude-desktop-extension/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338722.54378,
       "status": 200,
       "has_next": false
     },
@@ -64580,14 +64538,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debug-session/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338727.503225,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/mcp-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338727.167344,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/optimize/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338723.512774,
       "status": 200,
       "has_next": false
     },
@@ -64598,14 +64550,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/agent-sdk-dev/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338728.169303,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/test-file/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338728.507552,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/debugger/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338724.024796,
       "status": 200,
       "has_next": false
     },
@@ -64616,14 +64562,26 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/perf/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338729.1648881,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/bug-fix/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338725.017332,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/double-check/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338729.491503,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/commit/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338724.500598,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/backend-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338726.173399,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/explore/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338725.485116,
       "status": 200,
       "has_next": false
     },
@@ -64634,14 +64592,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/audit-project/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338730.152253,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/mcp-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338727.167344,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-worktrees/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338730.4749708,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/generate-api-docs/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338726.4688792,
       "status": 200,
       "has_next": false
     },
@@ -64652,14 +64610,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-review/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338731.444036,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/agent-sdk-dev/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338728.169303,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/documentation-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338731.1266198,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debug-session/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338727.503225,
       "status": 200,
       "has_next": false
     },
@@ -64670,20 +64628,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-branch-name/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338732.419661,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/perf/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338729.1648881,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/security-guidance/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338732.146328,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338733.394623,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/test-file/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338728.507552,
       "status": 200,
       "has_next": false
     },
@@ -64694,14 +64646,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/developer-growth-analysis/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338733.363935,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/double-check/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338729.491503,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/discuss/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338734.374729,
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/audit-project/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338730.152253,
       "status": 200,
       "has_next": false
     },
@@ -64712,8 +64664,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-fix/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338735.3769422,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-worktrees/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338730.4749708,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/documentation-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338731.1266198,
       "status": 200,
       "has_next": false
     },
@@ -64724,8 +64682,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/openapi-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338736.364983,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-review/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338731.444036,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/security-guidance/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338732.146328,
       "status": 200,
       "has_next": false
     },
@@ -64736,14 +64700,26 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-branch-name/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338732.419661,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/composio-community/awesome-claude-plugins/master/developer-growth-analysis/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338733.363935,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/performance-testing-review/.claude-plugin/plugin.json",
       "fetched_unix": 1796338735.108157,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pr/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338737.358767,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338733.394623,
       "status": 200,
       "has_next": false
     },
@@ -64754,8 +64730,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pull-request/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338738.3269491,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/discuss/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338734.374729,
       "status": 200,
       "has_next": false
     },
@@ -64766,8 +64742,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-github-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338739.310508,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-fix/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338735.3769422,
       "status": 200,
       "has_next": false
     },
@@ -64778,8 +64754,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338740.322946,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/openapi-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338736.364983,
       "status": 200,
       "has_next": false
     },
@@ -64790,8 +64766,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-pr/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338741.321999,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pr/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338737.358767,
       "status": 200,
       "has_next": false
     },
@@ -64802,8 +64778,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/husky/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338742.3890429,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pull-request/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338738.3269491,
       "status": 200,
       "has_next": false
     },
@@ -64814,9 +64790,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/2-commit-fast/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338743.342147,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-github-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338739.310508,
+      "status": 200,
       "has_next": false
     },
     {
@@ -64826,8 +64802,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-issue-resolve/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338744.323445,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338740.322946,
       "status": 200,
       "has_next": false
     },
@@ -64838,8 +64814,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/github-issue-fix/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338745.354259,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-pr/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338741.321999,
       "status": 200,
       "has_next": false
     },
@@ -64850,8 +64826,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/accessibility-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338746.305249,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/husky/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338742.3890429,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/2-commit-fast/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338743.342147,
       "status": 404,
       "has_next": false
     },
@@ -64862,8 +64844,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338747.3201542,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-issue-resolve/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338744.323445,
       "status": 200,
       "has_next": false
     },
@@ -64874,8 +64856,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-ethics-governance-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338748.337815,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/github-issue-fix/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338745.354259,
       "status": 200,
       "has_next": false
     },
@@ -64886,14 +64868,26 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/accessibility-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338746.305249,
+      "status": 404,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/seo-technical-optimization/.claude-plugin/plugin.json",
       "fetched_unix": 1796338748.022121,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analytics-reporter/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338749.301641,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338747.3201542,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-ethics-governance-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338748.337815,
       "status": 200,
       "has_next": false
     },
@@ -64904,8 +64898,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/angelos-symbo/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338750.306667,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analytics-reporter/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338749.301641,
       "status": 200,
       "has_next": false
     },
@@ -64916,14 +64910,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-integration-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338751.303328,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/angelos-symbo/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338750.306667,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/c4-architecture/.claude-plugin/plugin.json",
       "fetched_unix": 1796338750.9167411,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-integration-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338751.303328,
       "status": 200,
       "has_next": false
     },
@@ -64940,20 +64940,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/app-store-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338753.335148,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/multi-platform-apps/.claude-plugin/plugin.json",
       "fetched_unix": 1796338752.866061,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/b2b-project-shipper/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338754.339713,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/app-store-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338753.335148,
       "status": 200,
       "has_next": false
     },
@@ -64964,14 +64958,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/backend-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338755.366299,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/brand-guardian/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338756.398315,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/b2b-project-shipper/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338754.339713,
       "status": 200,
       "has_next": false
     },
@@ -64982,8 +64970,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ceo-quality-controller-agent/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338757.4149618,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/backend-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338755.366299,
       "status": 200,
       "has_next": false
     },
@@ -64994,20 +64982,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/changelog-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338758.400884,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/hr-legal-compliance/.claude-plugin/plugin.json",
       "fetched_unix": 1796338756.959289,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338759.431958,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/brand-guardian/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338756.398315,
       "status": 200,
       "has_next": false
     },
@@ -65018,8 +65000,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-reviewer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338760.425324,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ceo-quality-controller-agent/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338757.4149618,
       "status": 200,
       "has_next": false
     },
@@ -65030,8 +65012,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/codebase-documenter/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338761.4252238,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/changelog-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338758.400884,
       "status": 200,
       "has_next": false
     },
@@ -65042,8 +65024,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/compliance-automation-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338762.421216,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338759.431958,
       "status": 200,
       "has_next": false
     },
@@ -65054,8 +65036,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/content-creator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338763.441835,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-reviewer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338760.425324,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/codebase-documenter/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338761.4252238,
       "status": 200,
       "has_next": false
     },
@@ -65066,8 +65054,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context7-docs-fetcher/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338764.447341,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/compliance-automation-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338762.421216,
       "status": 200,
       "has_next": false
     },
@@ -65078,8 +65066,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/customer-success-manager/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338765.458776,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/content-creator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338763.441835,
       "status": 200,
       "has_next": false
     },
@@ -65090,14 +65078,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-privacy-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338766.44267,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-scientist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338767.4250472,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context7-docs-fetcher/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338764.447341,
       "status": 200,
       "has_next": false
     },
@@ -65108,8 +65090,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/database-performance-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338768.394229,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/customer-success-manager/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338765.458776,
       "status": 200,
       "has_next": false
     },
@@ -65120,8 +65102,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debugger/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338769.40574,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-privacy-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338766.44267,
       "status": 200,
       "has_next": false
     },
@@ -65132,8 +65114,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/deployment-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338770.384649,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-scientist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338767.4250472,
       "status": 200,
       "has_next": false
     },
@@ -65144,8 +65126,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/desktop-app-dev/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338771.404503,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/database-performance-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338768.394229,
       "status": 200,
       "has_next": false
     },
@@ -65156,8 +65138,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/devops-automator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338772.4200552,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debugger/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338769.40574,
       "status": 200,
       "has_next": false
     },
@@ -65168,14 +65150,20 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/deployment-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338770.384649,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/web-scripting/.claude-plugin/plugin.json",
       "fetched_unix": 1796338770.582061,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-integrator-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338773.4465852,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/desktop-app-dev/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338771.404503,
       "status": 200,
       "has_next": false
     },
@@ -65186,8 +65174,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-onboarding-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338774.4279401,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/devops-automator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338772.4200552,
       "status": 200,
       "has_next": false
     },
@@ -65198,8 +65186,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-security-reviewer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338775.415366,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-integrator-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338773.4465852,
       "status": 200,
       "has_next": false
     },
@@ -65210,8 +65198,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/experiment-tracker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338776.396877,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-onboarding-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338774.4279401,
       "status": 200,
       "has_next": false
     },
@@ -65222,8 +65210,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/feedback-synthesizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338777.369774,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-security-reviewer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338775.415366,
       "status": 200,
       "has_next": false
     },
@@ -65234,8 +65222,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/finance-tracker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338778.3679948,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/experiment-tracker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338776.396877,
       "status": 200,
       "has_next": false
     },
@@ -65246,8 +65234,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/flutter-mobile-app-dev/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338779.353338,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/feedback-synthesizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338777.369774,
       "status": 200,
       "has_next": false
     },
@@ -65258,8 +65246,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/frontend-developer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338780.406828,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/finance-tracker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338778.3679948,
       "status": 200,
       "has_next": false
     },
@@ -65270,8 +65258,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/growth-hacker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338781.4135191,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/flutter-mobile-app-dev/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338779.353338,
       "status": 200,
       "has_next": false
     },
@@ -65282,8 +65270,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/infrastructure-maintainer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338782.458445,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/frontend-developer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338780.406828,
       "status": 200,
       "has_next": false
     },
@@ -65294,8 +65282,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/instagram-curator/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338783.4591339,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/growth-hacker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338781.4135191,
       "status": 200,
       "has_next": false
     },
@@ -65306,8 +65294,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/joker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338784.507442,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/infrastructure-maintainer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338782.458445,
       "status": 200,
       "has_next": false
     },
@@ -65318,8 +65306,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-advisor/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338785.5041862,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/instagram-curator/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338783.4591339,
       "status": 200,
       "has_next": false
     },
@@ -65330,8 +65318,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-compliance-checker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338786.4698691,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/joker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338784.507442,
       "status": 200,
       "has_next": false
     },
@@ -65342,8 +65330,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-app-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338787.468765,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-advisor/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338785.5041862,
       "status": 200,
       "has_next": false
     },
@@ -65354,14 +65342,20 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-compliance-checker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338786.4698691,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/protect-mcp/.claude-plugin/plugin.json",
       "fetched_unix": 1796338786.183539,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-ux-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338788.453526,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-app-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338787.468765,
       "status": 200,
       "has_next": false
     },
@@ -65372,8 +65366,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/model-context-protocol-mcp-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338789.447849,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-ux-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338788.453526,
       "status": 200,
       "has_next": false
     },
@@ -65384,8 +65378,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/monitoring-observability-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338790.4317088,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/model-context-protocol-mcp-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338789.447849,
       "status": 200,
       "has_next": false
     },
@@ -65396,8 +65390,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/n8n-workflow-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338791.4611242,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/monitoring-observability-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338790.4317088,
       "status": 200,
       "has_next": false
     },
@@ -65408,8 +65402,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/onomastophes/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338792.4934819,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/n8n-workflow-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338791.4611242,
       "status": 200,
       "has_next": false
     },
@@ -65420,14 +65414,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/performance-benchmarker/.claude-plugin/plugin.json",
-      "fetched_unix": 1796338793.517036,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/onomastophes/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338792.4934819,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/pptx-deck-creation/.claude-plugin/plugin.json",
       "fetched_unix": 1796338792.167972,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/performance-benchmarker/.claude-plugin/plugin.json",
+      "fetched_unix": 1796338793.517036,
       "status": 200,
       "has_next": false
     },
@@ -65906,12 +65906,6 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Devin-AXIS/deepseek-design/main/package.json",
-      "fetched_unix": 1796338883.549731,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/sixtysevenlf/dsh-blender-plugin/main/package.json",
       "fetched_unix": 1796338883.3453581,
       "status": 200,
@@ -65930,26 +65924,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/xmanrui/dsh-im/main/package.json",
-      "fetched_unix": 1796338884.297198,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/strukto-ai/mirage/main/package.json",
-      "fetched_unix": 1796338883.30805,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/titanwings/distilly/dot-skill/package.json",
-      "fetched_unix": 1796338884.335914,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/package.json",
-      "fetched_unix": 1796338884.5914721,
+      "url": "https://raw.githubusercontent.com/Devin-AXIS/deepseek-design/main/package.json",
+      "fetched_unix": 1796338883.549731,
       "status": 200,
       "has_next": false
     },
@@ -65960,15 +65936,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/package.json",
-      "fetched_unix": 1796338884.254158,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/MemTensor/memmy-agent/main/package.json",
-      "fetched_unix": 1796338885.455751,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/strukto-ai/mirage/main/package.json",
+      "fetched_unix": 1796338883.30805,
+      "status": 404,
       "has_next": false
     },
     {
@@ -65978,20 +65948,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ADWMC/helm-d/main/package.json",
-      "fetched_unix": 1796338885.414409,
+      "url": "https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/package.json",
+      "fetched_unix": 1796338884.254158,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Ebony-Vinyl/dsh-our-free-model/main/package.json",
-      "fetched_unix": 1796338884.536927,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Tencent/BrowserSkill/main/package.json",
-      "fetched_unix": 1796338884.496542,
+      "url": "https://raw.githubusercontent.com/xmanrui/dsh-im/main/package.json",
+      "fetched_unix": 1796338884.297198,
       "status": 200,
       "has_next": false
     },
@@ -66002,8 +65966,38 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/omdsh-dev/DSH-better-sidebar/main/package.json",
-      "fetched_unix": 1796338885.5090141,
+      "url": "https://raw.githubusercontent.com/Tencent/BrowserSkill/main/package.json",
+      "fetched_unix": 1796338884.496542,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/package.json",
+      "fetched_unix": 1796338884.5914721,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/titanwings/distilly/dot-skill/package.json",
+      "fetched_unix": 1796338884.335914,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Ebony-Vinyl/dsh-our-free-model/main/package.json",
+      "fetched_unix": 1796338884.536927,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ADWMC/helm-d/main/package.json",
+      "fetched_unix": 1796338885.414409,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/MemTensor/memmy-agent/main/package.json",
+      "fetched_unix": 1796338885.455751,
       "status": 200,
       "has_next": false
     },
@@ -66016,6 +66010,12 @@
     {
       "url": "https://raw.githubusercontent.com/shaobeichen/dsh-pocket/main/package.json",
       "fetched_unix": 1796338885.305096,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/omdsh-dev/DSH-better-sidebar/main/package.json",
+      "fetched_unix": 1796338885.5090141,
       "status": 200,
       "has_next": false
     },
@@ -66128,8 +66128,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/fitchmultz/pi-agent-browser-native/main/package.json",
-      "fetched_unix": 1796338906.723661,
+      "url": "https://raw.githubusercontent.com/tintinweb/pi-manage-todo-list/master/package.json",
+      "fetched_unix": 1796338906.904098,
       "status": 200,
       "has_next": false
     },
@@ -66140,20 +66140,32 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/nedleeds/pi-compact-tools/main/package.json",
-      "fetched_unix": 1796338907.692186,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/trefeon/pi-freeflow/main/package.json",
-      "fetched_unix": 1796338907.741046,
+      "url": "https://raw.githubusercontent.com/fitchmultz/pi-agent-browser-native/main/package.json",
+      "fetched_unix": 1796338906.723661,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/johnlindquist/pi-emphasis/main/package.json",
       "fetched_unix": 1796338906.683698,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nedleeds/pi-compact-tools/main/package.json",
+      "fetched_unix": 1796338907.692186,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/boadij/pi-herdsman/main/package.json",
+      "fetched_unix": 1796338907.7114282,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fitchmultz/pi-cursor-sdk/main/package.json",
+      "fetched_unix": 1796338906.973778,
       "status": 200,
       "has_next": false
     },
@@ -66170,20 +66182,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/fitchmultz/pi-cursor-sdk/main/package.json",
-      "fetched_unix": 1796338906.973778,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/boadij/pi-herdsman/main/package.json",
-      "fetched_unix": 1796338907.7114282,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ShawTim/gemini-app2api/main/package.json",
-      "fetched_unix": 1796338908.683268,
+      "url": "https://raw.githubusercontent.com/trefeon/pi-freeflow/main/package.json",
+      "fetched_unix": 1796338907.741046,
       "status": 200,
       "has_next": false
     },
@@ -66194,26 +66194,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ronnieops/pi-search-hub/main/package.json",
-      "fetched_unix": 1796338907.969501,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tintinweb/pi-manage-todo-list/master/package.json",
-      "fetched_unix": 1796338906.904098,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/tmustier/codex-computer-use-mcp/main/package.json",
-      "fetched_unix": 1796338908.7698119,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/package.json",
-      "fetched_unix": 1796338908.6781309,
+      "url": "https://raw.githubusercontent.com/nicobailon/pi-better/main/package.json",
+      "fetched_unix": 1796338908.731102,
       "status": 200,
       "has_next": false
     },
@@ -66224,20 +66206,26 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/ronnieops/pi-search-hub/main/package.json",
+      "fetched_unix": 1796338907.969501,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/iamaamir/pi-bifrost/main/package.json",
       "fetched_unix": 1796338908.947986,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/nicobailon/pi-better/main/package.json",
-      "fetched_unix": 1796338908.731102,
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/package.json",
+      "fetched_unix": 1796338908.6781309,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/dodo-reach/pi-clarify/main/package.json",
-      "fetched_unix": 1796338908.9549382,
+      "url": "https://raw.githubusercontent.com/ShawTim/gemini-app2api/main/package.json",
+      "fetched_unix": 1796338908.683268,
       "status": 200,
       "has_next": false
     },
@@ -66248,8 +66236,20 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/tmustier/codex-computer-use-mcp/main/package.json",
+      "fetched_unix": 1796338908.7698119,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/carderne/pi-nvim/main/package.json",
       "fetched_unix": 1796338908.957838,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/dodo-reach/pi-clarify/main/package.json",
+      "fetched_unix": 1796338908.9549382,
       "status": 200,
       "has_next": false
     },
@@ -66488,6 +66488,12 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=3",
+      "fetched_unix": 1796339099.111425,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=5",
       "fetched_unix": 1796339099.012388,
       "status": 200,
@@ -66506,8 +66512,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=3",
-      "fetched_unix": 1796339099.111425,
+      "url": "https://pi.dev/packages?page=7",
+      "fetched_unix": 1796339100.616487,
       "status": 200,
       "has_next": false
     },
@@ -66518,20 +66524,20 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=8",
-      "fetched_unix": 1796339100.6863859,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=9",
       "fetched_unix": 1796339100.785236,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=7",
-      "fetched_unix": 1796339100.616487,
+      "url": "https://pi.dev/packages?page=8",
+      "fetched_unix": 1796339100.6863859,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=13",
+      "fetched_unix": 1796339102.424639,
       "status": 200,
       "has_next": false
     },
@@ -66554,26 +66560,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=13",
-      "fetched_unix": 1796339102.424639,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=14",
-      "fetched_unix": 1796339403.289776,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=15",
       "fetched_unix": 1796339403.210868,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=17",
-      "fetched_unix": 1796339403.227027,
       "status": 200,
       "has_next": false
     },
@@ -66584,14 +66572,14 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=18",
-      "fetched_unix": 1796339114.377255,
+      "url": "https://pi.dev/packages?page=17",
+      "fetched_unix": 1796339403.227027,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=20",
-      "fetched_unix": 1796339114.4176068,
+      "url": "https://pi.dev/packages?page=14",
+      "fetched_unix": 1796339403.289776,
       "status": 200,
       "has_next": false
     },
@@ -66602,8 +66590,26 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=20",
+      "fetched_unix": 1796339114.4176068,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=19",
       "fetched_unix": 1796339114.48627,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=18",
+      "fetched_unix": 1796339114.377255,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=23",
+      "fetched_unix": 1796339116.047484,
       "status": 200,
       "has_next": false
     },
@@ -66614,8 +66620,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=23",
-      "fetched_unix": 1796339116.047484,
+      "url": "https://pi.dev/packages?page=25",
+      "fetched_unix": 1796339116.433412,
       "status": 200,
       "has_next": false
     },
@@ -66632,8 +66638,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=25",
-      "fetched_unix": 1796339116.433412,
+      "url": "https://pi.dev/packages?page=29",
+      "fetched_unix": 1796339404.9565408,
       "status": 200,
       "has_next": false
     },
@@ -66650,24 +66656,6 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=30",
-      "fetched_unix": 1796339405.148679,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=29",
-      "fetched_unix": 1796339404.9565408,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=31",
-      "fetched_unix": 1796339404.917699,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=32",
       "fetched_unix": 1796339128.651956,
       "status": 200,
@@ -66680,8 +66668,14 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=36",
-      "fetched_unix": 1796339130.295455,
+      "url": "https://pi.dev/packages?page=30",
+      "fetched_unix": 1796339405.148679,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=31",
+      "fetched_unix": 1796339404.917699,
       "status": 200,
       "has_next": false
     },
@@ -66692,20 +66686,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=35",
-      "fetched_unix": 1796339129.960586,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=38",
-      "fetched_unix": 1796339131.626546,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=39",
-      "fetched_unix": 1796339131.865088,
+      "url": "https://pi.dev/packages?page=36",
+      "fetched_unix": 1796339130.295455,
       "status": 200,
       "has_next": false
     },
@@ -66716,14 +66698,32 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=35",
+      "fetched_unix": 1796339129.960586,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=40",
       "fetched_unix": 1796339131.902252,
       "status": 200,
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=38",
+      "fetched_unix": 1796339131.626546,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=41",
       "fetched_unix": 1796339132.059596,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=39",
+      "fetched_unix": 1796339131.865088,
       "status": 200,
       "has_next": false
     },
@@ -66752,12 +66752,6 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=47",
-      "fetched_unix": 1796339406.548309,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=46",
       "fetched_unix": 1796339406.55117,
       "status": 200,
@@ -66770,14 +66764,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=50",
-      "fetched_unix": 1796339145.425834,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=52",
-      "fetched_unix": 1796339142.9074292,
+      "url": "https://pi.dev/packages?page=47",
+      "fetched_unix": 1796339406.548309,
       "status": 200,
       "has_next": false
     },
@@ -66788,8 +66776,20 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=50",
+      "fetched_unix": 1796339145.425834,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=51",
       "fetched_unix": 1796339145.599252,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=52",
+      "fetched_unix": 1796339142.9074292,
       "status": 200,
       "has_next": false
     },
@@ -66818,14 +66818,14 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=57",
-      "fetched_unix": 1796339446.523178,
+      "url": "https://pi.dev/packages?page=58",
+      "fetched_unix": 1796339446.517811,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=60",
-      "fetched_unix": 1796339417.658515,
+      "url": "https://pi.dev/packages?page=57",
+      "fetched_unix": 1796339446.523178,
       "status": 200,
       "has_next": false
     },
@@ -66836,14 +66836,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=58",
-      "fetched_unix": 1796339446.517811,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=63",
-      "fetched_unix": 1796339158.8058949,
+      "url": "https://pi.dev/packages?page=60",
+      "fetched_unix": 1796339417.658515,
       "status": 200,
       "has_next": false
     },
@@ -66854,20 +66848,14 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=63",
+      "fetched_unix": 1796339158.8058949,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=62",
       "fetched_unix": 1796339158.26601,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=64",
-      "fetched_unix": 1796339159.4644978,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=67",
-      "fetched_unix": 1796339160.50365,
       "status": 200,
       "has_next": false
     },
@@ -66878,8 +66866,26 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=64",
+      "fetched_unix": 1796339159.4644978,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=66",
       "fetched_unix": 1796339159.905486,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=67",
+      "fetched_unix": 1796339160.50365,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=68",
+      "fetched_unix": 1796339161.355649,
       "status": 200,
       "has_next": false
     },
@@ -66896,12 +66902,6 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=68",
-      "fetched_unix": 1796339161.355649,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=71",
       "fetched_unix": 1796339162.147205,
       "status": 200,
@@ -66910,12 +66910,6 @@
     {
       "url": "https://pi.dev/packages?page=72",
       "fetched_unix": 1796339162.896629,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=75",
-      "fetched_unix": 1796339418.786517,
       "status": 200,
       "has_next": false
     },
@@ -66932,8 +66926,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=76",
-      "fetched_unix": 1796339419.398498,
+      "url": "https://pi.dev/packages?page=75",
+      "fetched_unix": 1796339418.786517,
       "status": 200,
       "has_next": false
     },
@@ -66944,20 +66938,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=79",
-      "fetched_unix": 1796339174.274839,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=80",
-      "fetched_unix": 1796339175.257706,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=81",
-      "fetched_unix": 1796339175.619936,
+      "url": "https://pi.dev/packages?page=76",
+      "fetched_unix": 1796339419.398498,
       "status": 200,
       "has_next": false
     },
@@ -66968,20 +66950,26 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=79",
+      "fetched_unix": 1796339174.274839,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=81",
+      "fetched_unix": 1796339175.619936,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=80",
+      "fetched_unix": 1796339175.257706,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=82",
       "fetched_unix": 1796339175.821861,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=86",
-      "fetched_unix": 1796339420.4066508,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=84",
-      "fetched_unix": 1796339176.931992,
       "status": 200,
       "has_next": false
     },
@@ -66992,14 +66980,20 @@
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=84",
+      "fetched_unix": 1796339176.931992,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=85",
       "fetched_unix": 1796339420.4460318,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=88",
-      "fetched_unix": 1796339421.074801,
+      "url": "https://pi.dev/packages?page=86",
+      "fetched_unix": 1796339420.4066508,
       "status": 200,
       "has_next": false
     },
@@ -67016,14 +67010,20 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=90",
-      "fetched_unix": 1796339188.311125,
+      "url": "https://pi.dev/packages?page=91",
+      "fetched_unix": 1796339188.345081,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=91",
-      "fetched_unix": 1796339188.345081,
+      "url": "https://pi.dev/packages?page=88",
+      "fetched_unix": 1796339421.074801,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=90",
+      "fetched_unix": 1796339188.311125,
       "status": 200,
       "has_next": false
     },
@@ -67046,12 +67046,6 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=96",
-      "fetched_unix": 1796339190.684324,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=95",
       "fetched_unix": 1796339190.059962,
       "status": 200,
@@ -67064,8 +67058,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=97",
-      "fetched_unix": 1796339191.45638,
+      "url": "https://pi.dev/packages?page=96",
+      "fetched_unix": 1796339190.684324,
       "status": 200,
       "has_next": false
     },
@@ -67076,8 +67070,20 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=102",
-      "fetched_unix": 1796339422.1507268,
+      "url": "https://pi.dev/packages?page=97",
+      "fetched_unix": 1796339191.45638,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=100",
+      "fetched_unix": 1796339422.0891578,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=103",
+      "fetched_unix": 1796339448.8078122,
       "status": 200,
       "has_next": false
     },
@@ -67088,8 +67094,14 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=100",
-      "fetched_unix": 1796339422.0891578,
+      "url": "https://pi.dev/packages?page=102",
+      "fetched_unix": 1796339422.1507268,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=106",
+      "fetched_unix": 1796339203.8513138,
       "status": 200,
       "has_next": false
     },
@@ -67106,26 +67118,8 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=103",
-      "fetched_unix": 1796339448.8078122,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=106",
-      "fetched_unix": 1796339203.8513138,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=107",
       "fetched_unix": 1796339203.9224808,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://pi.dev/packages?page=109",
-      "fetched_unix": 1796339205.549284,
       "status": 200,
       "has_next": false
     },
@@ -67136,20 +67130,26 @@
       "has_next": false
     },
     {
-      "url": "https://pi.dev/packages?page=112",
-      "fetched_unix": 1796339205.661022,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://pi.dev/packages?page=110",
       "fetched_unix": 1796339205.586279,
       "status": 200,
       "has_next": false
     },
     {
+      "url": "https://pi.dev/packages?page=109",
+      "fetched_unix": 1796339205.549284,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://pi.dev/packages?page=111",
       "fetched_unix": 1796339205.817183,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://pi.dev/packages?page=112",
+      "fetched_unix": 1796339205.661022,
       "status": 200,
       "has_next": false
     },

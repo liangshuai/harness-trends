@@ -92,7 +92,11 @@ description: 为大厂技术实践与 AI Coding 方法论撰写老板可审阅�
   - **arXiv 与研究机构**：cs.SE/cs.AI 论文、METR、DORA、GitClear、Stack Overflow 调查、GitHub Octoverse；
   - **企业工程博客**：Thoughtworks Insights、Netflix/Meta/Uber/Microsoft Eng Blog 的 AI coding 实践文；
   - **社区聚合**：lobste.rs（按 tag）、dev.to、Product Hunt 的 AI coding 类、awesome 列表更新；
-  - **中文媒体**：InfoQ 中文、量子位、机器之心、晚点LatePost、雷峰网、腾讯新闻科技、掘金/知乎热榜（区分转述与原文，量化数据尽量回溯官方源）。
+  - **国内动态（必选项：每期至少 2 条国内条目，漏掉即为信息源故障）**：
+    - 厂商与产品固定检索词：阿里（Qoder（原通义灵码，2026-05 更名，两个名字都要查）、码上大会）、腾讯 CodeBuddy、字节 Trae、百度文心快码/Comate、DeepSeek 官方动态、智谱；
+    - 渠道：阿里云开发者社区（developer.aliyun.com）、腾讯云社区、InfoQ 中文、量子位、机器之心、晚点LatePost、掘金/知乎热榜（区分转述与原文，量化数据尽量回溯官方源）；
+    - 大会日历（会前预告/会后要点都算动态）：阿里云「码上」嘉年华（12月）、云栖大会（9-10月）、AICon 北京（12月）、中国AI智能体大会（12月）、QCon/ArchSummit、世界互联网大会乌镇（11月）、AWS re:Invent（11-12月）；
+    - 重点抓：产品发布（如 QBot）、用户量/营收等商业化数字、获奖、国内外同日对位发布。
 - 限定词：`site:arxiv.org`、`site:infoq.cn`、`公司名 + 官方博客`、`发布时间限定`
 
 ## 紧凑模式（嵌入周报等载体时）

@@ -131,9 +131,9 @@
       ]
     },
     {
-      "text": "Show HN 12-02：Truss，为agent编写软件而优化的编程语言（finiteloop）；「agent友好语言」成新赛道，建议关注其与现有工具链的互操作能力",
+      "text": "Qoder（原通义灵码）11月获世界互联网大会领先科技奖（乌镇）；上线9个月全球用户超500万、企业营收占比超70%，国内AI编程商业化进度可对标",
       "sources": [
-        "https://github.com/finiteloop/truss"
+        "https://developer.aliyun.com/article/1793365"
       ]
     },
     {
@@ -143,15 +143,15 @@
       ]
     },
     {
-      "text": "Advent of Code 2026于12-01开跑（HN 762分）：编码agent的年度公开练兵场，可借用其题集做多引擎横评与版本回归的现成基准",
+      "text": "阿里云与亚马逊同日发布AI Agent编程基础设施，国内云厂与AWS在agent编程底座正面对位；多云选型建议同时评估企业级安全与SDK成熟度",
       "sources": [
-        "https://adventofcode.com/2026"
+        "https://developer.aliyun.com/article/1792808"
       ]
     },
     {
-      "text": "SessionGraph 11-27上线：把全部编码agent会话可视化为一张交互图（Show HN 81分）；会话资产管理工具开始成型的信号，可评估接入自有机型",
+      "text": "阿里云12-02在上海办「码上2027」嘉年华并发布Qoder QBot：一句话目标即动态组织多Bot分工交付、7×24在线；建议对标其多Bot编排与验收机制",
       "sources": [
-        "https://sessiongraph.ai/"
+        "https://developer.aliyun.com/article/1792994"
       ]
     }
   ]
