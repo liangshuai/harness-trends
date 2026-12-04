@@ -77,6 +77,8 @@ python3 -m unittest discover -s tests   # 应输出 34 tests OK
 python3 run_report.py --refresh
 ```
 
+**默认窗口终点=北京时间的昨天**（面向国内读者；UTC 在北京时间 0-8 点仍是"前一天"，用 UTC 昨天会把终点拖后一天）。npm 末日未结算时由默认规则单独偏移取 7 个已结算日，**不改变窗口终点**。
+
 每周正式更新用 `--refresh`（忽略跨轮缓存全量重采，约 3–8 分钟：Pi 目录约 108 页 + GitHub 采样 + OpenRouter 多窗口）。
 改代码或加了编辑笔记后重渲染用**不带参数**的 `python3 run_report.py`（24h 缓存复用，秒级）。
 

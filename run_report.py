@@ -199,7 +199,9 @@ def main():
         parser.error('candidate-limit 和 contributor-limit 必须在1–100之间')
     config['collection']=settings
     archive_current(reports,ROOT)
-    end=args.end or datetime.now(timezone.utc).date()-timedelta(days=1)
+    # 默认终点=北京时间的昨天（本报告面向国内读者，UTC 在北京时间 0-8 点仍处"前一天"，
+    # 用 UTC 昨天会把窗口终点整体拖后一天）；npm 末日未结算由 npm_collection_plan 单独偏移，不影响窗口终点。
+    end=args.end or (datetime.now(timezone.utc)+timedelta(hours=8)).date()-timedelta(days=1)
     if end>=datetime.now(timezone.utc).date():
         parser.error('只能统计已完成的UTC日')
     start=end-timedelta(days=6)

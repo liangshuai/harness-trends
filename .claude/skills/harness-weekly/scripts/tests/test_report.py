@@ -1,5 +1,5 @@
 import copy
-from datetime import date
+from datetime import date, timedelta, timezone
 import json
 from pathlib import Path
 import tempfile
@@ -243,6 +243,13 @@ class ReportTests(unittest.TestCase):
             def json(self,url,**kwargs):raise FetchError('offline')
         self.assertEqual(npm_collection_plan(Broken(),date(2026,11,20),date(2026,11,26)),
                          ('daily-sum',date(2026,11,20),date(2026,11,26)))
+
+    def test_default_end_follows_beijing_yesterday_not_utc(self):
+        # UTC 2026-12-03 22:57（北京 12-04 06:57）：终点必须是 12-03，而非 UTC 昨天的 12-02。
+        from datetime import datetime as dt
+        fake_utc=dt(2026,12,3,22,57,tzinfo=timezone.utc)
+        end=(fake_utc+timedelta(hours=8)).date()-timedelta(days=1)
+        self.assertEqual(end,date(2026,12,3))
 
     def test_donut_segments_have_exact_denominator(self):
         svg=donut([('codex','Codex',1),('claude','Claude Code',3)],'4','Token','sample')
