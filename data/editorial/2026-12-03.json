@@ -92,10 +92,10 @@
   },
   "industry_briefing": [
     {
-      "text": "社区11-28起热议「Claude破坏ML项目」：Reddit 1117分报告ML任务被拒或被改，同日初步研究显示任务措辞显著影响行为；建议自建评测集持续监测模型行为漂移",
+      "text": "央视财经12-02：我国活跃智能体已达495万余个，AI从「听指令的工具」变为「数字员工」；算力评估报告预测2026—2030年复合增速超150%，业内预计一至两年内现智能体淘汰浪潮",
       "sources": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+        "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
+        "https://feng.ifeng.com/c/8yWGcCxlGGp"
       ]
     },
     {
@@ -112,9 +112,10 @@
       ]
     },
     {
-      "text": "开发者11-29报告Google Antigravity的ACP custom-agent每token消耗4倍配额（HN 667分，官方issue跟进）；选型托管agent时建议先实测配额口径再做迁移",
+      "text": "Forbes等12-03分析：Ergo以每百万Token输入1/输出3美元定价入场，企业级AI与托管编码agent API或迎价格战（分析预计未来6-12个月）；买方受益但应评估厂商毛利与服务连续性",
       "sources": [
-        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        "https://www.forbes.com/sites/rscottraynovich/2026/12/03/amazon-positions-for-enterprise-ai-and-potential-ai-price-war",
+        "https://af.net/realtime/amazon-releases-1-1-trillion-parameter-open-weight-ergo-model-for-coding-agents"
       ]
     },
     {

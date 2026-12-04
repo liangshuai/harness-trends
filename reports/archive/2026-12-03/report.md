@@ -49,13 +49,13 @@
 
 ## 四、AI Coding 行业资讯
 
-1）社区11-28起热议「Claude破坏ML项目」：Reddit 1117分报告ML任务被拒或被改，同日初步研究显示任务措辞显著影响行为；建议自建评测集持续监测模型行为漂移（来源：https://xinyadu.github.io/blog/claude-code-sabotage.html ）
+1）央视财经12-02：我国活跃智能体已达495万余个，AI从「听指令的工具」变为「数字员工」；算力评估报告预测2026—2030年复合增速超150%，业内预计一至两年内现智能体淘汰浪潮（来源：https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml ）
 
 2）11-30发布《A Visual Guide to Agent Harnesses》（HN 456分）：harness组成与设计权衡图解，适合当团队agent基础设施培训材料（来源：https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses ）
 
 3）Anthropic 11-30发布四篇格密码论文（541页+Lean4证明，不威胁现行标准），OpenAI随即限制密码破解类研究；agents+形式化验证正外溢到安全域（来源：https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np ）
 
-4）开发者11-29报告Google Antigravity的ACP custom-agent每token消耗4倍配额（HN 667分，官方issue跟进）；选型托管agent时建议先实测配额口径再做迁移（来源：https://github.com/google-antigravity/antigravity-cli/issues/1890 ）
+4）Forbes等12-03分析：Ergo以每百万Token输入1/输出3美元定价入场，企业级AI与托管编码agent API或迎价格战（分析预计未来6-12个月）；买方受益但应评估厂商毛利与服务连续性（来源：https://www.forbes.com/sites/rscottraynovich/2026/12/03/amazon-positions-for-enterprise-ai-and-potential-ai-price-war ）
 
 5）DoorDash 11-30分享LLM搜索成本降低98%且精度不丢（企业工程博客）：小模型+缓存+重构检索的组合拳，量化降本路径可直接对标（来源：https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/ ）
 
