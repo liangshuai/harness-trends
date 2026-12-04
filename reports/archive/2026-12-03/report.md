@@ -53,7 +53,7 @@
 
 2）11-30发布《A Visual Guide to Agent Harnesses》（HN 456分）：harness组成与设计权衡图解，适合当团队agent基础设施培训材料（来源：https://newsletter.maartengrootendorst.com/p/a-visual-guide-to-agent-harnesses ）
 
-3）《Agent harnesses need their eBPF》（HN 282分，12-03超窗1天标注）：主张给harness建统一的可观测层；建议底座引入trace级agent行为记录与性能剖析（来源：https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/ ）
+3）Anthropic 11-30发布四篇格密码论文（541页+Lean4证明，不威胁现行标准），OpenAI随即限制密码破解类研究；agents+形式化验证正外溢到安全域（来源：https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np ）
 
 4）开发者11-29报告Google Antigravity的ACP custom-agent每token消耗4倍配额（HN 667分，官方issue跟进）；选型托管agent时建议先实测配额口径再做迁移（来源：https://github.com/google-antigravity/antigravity-cli/issues/1890 ）
 

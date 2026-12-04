@@ -105,9 +105,10 @@
       ]
     },
     {
-      "text": "《Agent harnesses need their eBPF》（HN 282分，12-03超窗1天标注）：主张给harness建统一的可观测层；建议底座引入trace级agent行为记录与性能剖析",
+      "text": "Anthropic 11-30发布四篇格密码论文（541页+Lean4证明，不威胁现行标准），OpenAI随即限制密码破解类研究；agents+形式化验证正外溢到安全域",
       "sources": [
-        "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/"
+        "https://cacm.acm.org/blogcacm/what-happened-in-fall-2026-ai-and-p-vs-np",
+        "https://www.axios.com/2026/11/28/ai-math-breakthroughs-encryption-p-vs-np"
       ]
     },
     {

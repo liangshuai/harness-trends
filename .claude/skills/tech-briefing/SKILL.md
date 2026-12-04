@@ -92,6 +92,7 @@ description: 为大厂技术实践与 AI Coding 方法论撰写老板可审阅�
   - **arXiv 与研究机构**：cs.SE/cs.AI 论文、METR、DORA、GitClear、Stack Overflow 调查、GitHub Octoverse；
   - **企业工程博客**：Thoughtworks Insights、Netflix/Meta/Uber/Microsoft Eng Blog 的 AI coding 实践文；
   - **社区聚合**：lobste.rs（按 tag）、dev.to、Product Hunt 的 AI coding 类、awesome 列表更新；
+  - **AI×安全/密码学交叉**（OpenAI/Anthropic/Google 的密码学研究、形式化验证突破、AI 能力边界讨论——这类事件同时覆盖能力面与风险面，HN/中文媒体均会热议）；检索词 `AI cryptography breakthrough`、`AI P=NP`、`lattice cryptography AI`、`AI 密码学`；
   - **国内动态（必选项：每期至少 2 条国内条目，漏掉即为信息源故障）**：
     - 厂商与产品固定检索词：阿里（Qoder（原通义灵码，2026-05 更名，两个名字都要查）、码上大会）、腾讯 CodeBuddy、字节 Trae、百度文心快码/Comate、DeepSeek 官方动态、智谱；
     - 渠道：阿里云开发者社区（developer.aliyun.com）、腾讯云社区、InfoQ 中文、量子位、机器之心、晚点LatePost、掘金/知乎热榜（区分转述与原文，量化数据尽量回溯官方源）；
