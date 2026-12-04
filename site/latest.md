@@ -61,11 +61,11 @@
 
 6）DeepMind 12-02博客：用agents加形式化验证发现更快的量子算法；形式化验证在agent工作流中的价值再获顶流实验室背书，可纳入质量层候选（来源：https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/ ）
 
-7）Qoder（原通义灵码）11月获世界互联网大会领先科技奖（乌镇）；上线9个月全球用户超500万、企业营收占比超70%，国内AI编程商业化进度可对标（来源：https://developer.aliyun.com/article/1793365 ）
+7）Qoder（原通义灵码）11-02获世界互联网大会领先科技奖（乌镇，全球20项入选、国内唯一通用Agent）；官方口径全球用户超800万、企业客户超10万家，国内AI编程商业化可对标（来源：https://finance.sina.com.cn/stock/t/2026-11-02/doc-inixiynw2801723.shtml ）
 
 8）安全厂商11-28报告Hugging Face上带恶意代码的GGUF模型已致2400人中招（HN 323分）；模型供应链安全应纳入底座的模型准入检查项（来源：https://malspark.com/blog/malicious-gguf-models-hugging-face/ ）
 
-9）阿里云与亚马逊同日发布AI Agent编程基础设施，国内云厂与AWS在agent编程底座正面对位；多云选型建议同时评估企业级安全与SDK成熟度（来源：https://developer.aliyun.com/article/1792808 ）
+9）亚马逊12-02在re:Invent发布开放权重模型Ergo：1.1万亿参数MoE、百万Token上下文、主打Agent编程，与阿里云「码上2027」同日对位；多云选型建议实测自托管与Bedrock成本（来源：https://article.pchome.net/content-2198494.html ）
 
 10）阿里云12-02在上海办「码上2027」嘉年华并发布Qoder QBot：一句话目标即动态组织多Bot分工交付、7×24在线；建议对标其多Bot编排与验收机制（来源：https://developer.aliyun.com/article/1792994 ）
 
