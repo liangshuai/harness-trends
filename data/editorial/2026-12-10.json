@@ -96,12 +96,6 @@
   },
   "industry_briefing": [
     {
-      "text": "OpenAI官博12-04案例：Sierra放弃自研harness，基于Codex app server一周跑通端到端云Agent，权限系统2天完成（原估3个月）；建议评估复用现成harness而非自建",
-      "sources": [
-        "https://openai.com/business/customer-stories/sierra-internal-ai-codex/"
-      ]
-    },
-    {
       "text": "OpenAI官博12-08案例：Perplexity用Codex承担写代码、测试、评审与PR安全检查，远程开发实例可从手机、Slack触发并产出PR；编码Agent正接管软件开发生命周期",
       "sources": [
         "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/"
@@ -156,6 +150,12 @@
       "sources": [
         "https://mlq.ai/news/donald-knuth-devotes-his-annual-christmas-lecture-to-anthropics-claude",
         "https://www.lesswrong.com/posts/g4fRpj6S9joAhSkWk/donald-knuth-near-the-end"
+      ]
+    },
+    {
+      "text": "实践观察12-06（HN 695分）：珊瑚保育等一线人员零代码基础，已用Agent自建标注、筹款等工具；作者判断「不主动走近用户，用户就去找Claude」；建议产品前置自助构建能力",
+      "sources": [
+        "https://fig.blue/posts/they-are-vibecoding-in-the-field/"
       ]
     }
   ]
