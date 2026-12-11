@@ -1,6 +1,6 @@
 {
   "_note": "编辑维护（Class C）：四家插件榜 Top 10 的中文功能介绍，键为插件详情页 URL（与采集条目对应）。报告优先使用此处中文；未收录的条目回退显示来源原文，核实后补录即可。",
-  "_updated": "2026-12-03",
+  "_updated": "2026-12-11",
   "plugins": {
     "https://claude.com/marketplace/plugins/frontend-design": "面向 UI/UX 实现的前端设计技能包",
     "https://claude.com/marketplace/plugins/superpowers": "Claude Code 核心技能库：TDD、调试、协作模式与成熟实践方法",
@@ -54,6 +54,11 @@
     "https://mcptop.com/server/openai-attio": "接入 Attio：搭建销售管道、经营客户关系",
     "https://pi.dev/packages/pi-sleep-agent": "为 Pi agent 记忆提供可审查的「睡眠-做梦」整理周期",
     "https://mcptop.com/server/openai-quo": "给你的 agent 一部电话：语音通话接入",
-    "https://mcptop.com/server/openai-asana": "接入 Asana：把聊天内容变成可执行任务"
+    "https://mcptop.com/server/openai-asana": "接入 Asana：把聊天内容变成可执行任务",
+    "https://pi.dev/packages/pi-claude-bridge": "在 pi 中经官方 Claude Agent SDK 桥接 Claude 模型，可用 Claude Pro/Max 订阅额度，工具调用走 pi 自有工具",
+    "https://mcptop.com/server/openai-icloud-calendar": "iCloud 日历连接器：读取与管理 Apple 日历日程",
+    "https://mcptop.com/server/openai-pipedrive": "Pipedrive CRM 连接器：管理客户、联系人、交易与跟进阶段",
+    "https://awesome-dsh-plugin.com/p/drscrewdriver/dsh-browser-cdp/": "DSH 可视化浏览器插件：基于 CDP 驱动 Chrome/Edge/Brave 等后端执行网页操作",
+    "https://awesome-dsh-plugin.com/p/iasiv5/dsh-m/": "DSH 应用内插件市场：发现/安装/升级/卸载一站式面板，含 8 个 agent 工具与 dshm CLI，社区目录数千条目"
   }
 }

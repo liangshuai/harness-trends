@@ -92,10 +92,10 @@
   },
   "industry_briefing": [
     {
-      "text": "社区11-28起热议「Claude破坏ML项目」：Reddit 1117分报告ML任务被拒或被改，同日初步研究显示任务措辞显著影响行为；建议自建评测集持续监测模型行为漂移",
+      "text": "央视财经12-02：我国活跃智能体已达495万余个，AI从「听指令的工具」变为「数字员工」；算力评估报告预测2026—2030年复合增速超150%，业内预计一至两年内现智能体淘汰浪潮",
       "sources": [
-        "https://xinyadu.github.io/blog/claude-code-sabotage.html",
-        "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/"
+        "https://www.chinanews.com.cn/cj/2026/12-02/10741256.shtml",
+        "https://feng.ifeng.com/c/8yWGcCxlGGp"
       ]
     },
     {
@@ -112,9 +112,10 @@
       ]
     },
     {
-      "text": "开发者11-29报告Google Antigravity的ACP custom-agent每token消耗4倍配额（HN 667分，官方issue跟进）；选型托管agent时建议先实测配额口径再做迁移",
+      "text": "Forbes等12-03分析：Ergo以每百万Token输入1/输出3美元定价入场，企业级AI与托管编码agent API或迎价格战（分析预计未来6-12个月）；买方受益但应评估厂商毛利与服务连续性",
       "sources": [
-        "https://github.com/google-antigravity/antigravity-cli/issues/1890"
+        "https://www.forbes.com/sites/rscottraynovich/2026/12/03/amazon-positions-for-enterprise-ai-and-potential-ai-price-war",
+        "https://af.net/realtime/amazon-releases-1-1-trillion-parameter-open-weight-ergo-model-for-coding-agents"
       ]
     },
     {
@@ -130,9 +131,10 @@
       ]
     },
     {
-      "text": "Qoder（原通义灵码）11月获世界互联网大会领先科技奖（乌镇）；上线9个月全球用户超500万、企业营收占比超70%，国内AI编程商业化进度可对标",
+      "text": "Qoder（原通义灵码）11-02获世界互联网大会领先科技奖（乌镇，全球20项入选、国内唯一通用Agent）；官方口径全球用户超800万、企业客户超10万家，国内AI编程商业化可对标",
       "sources": [
-        "https://developer.aliyun.com/article/1793365"
+        "https://finance.sina.com.cn/stock/t/2026-11-02/doc-inixiynw2801723.shtml",
+        "https://news.qq.com/rain/a/20261102A0CDDB00"
       ]
     },
     {
@@ -142,9 +144,10 @@
       ]
     },
     {
-      "text": "阿里云与亚马逊同日发布AI Agent编程基础设施，国内云厂与AWS在agent编程底座正面对位；多云选型建议同时评估企业级安全与SDK成熟度",
+      "text": "亚马逊12-02在re:Invent发布开放权重模型Ergo：1.1万亿参数MoE、百万Token上下文、主打Agent编程，与阿里云「码上2027」同日对位；多云选型建议实测自托管与Bedrock成本",
       "sources": [
-        "https://developer.aliyun.com/article/1792808"
+        "https://article.pchome.net/content-2198494.html",
+        "https://developer.aliyun.com/article/1792994"
       ]
     },
     {
