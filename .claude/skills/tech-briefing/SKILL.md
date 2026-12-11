@@ -19,6 +19,10 @@ description: 为大厂技术实践与 AI Coding 方法论撰写老板可审阅�
   5. 团队层：知名团队/从业者的规模化实践（如土豆姐/Lauren Tan 类实践分享）、度量与回滚率等结果数据。
   取近一个月内新发布或新解读的材料；若主题持续演进且本周无新发布，可作为「方法论速览」条目收录，但必须标注「方法论背景，非本周新闻」，且内容要有可落地步骤。
 
+## 主题边界（先于一切检索）
+
+简报讲的是 **AI Coding**：编码 Agent/Harness/IDE/CLI 的工具产品动态、编码模型发布与评测、AI 编码的量化研究与企业落地实践、研发方法论（上述五层）。**不收泛 AI 新闻**——融资/IPO/估值、监管立法、AI 安全政策与攻防评测、非编码领域的模型与科研突破、算力芯片硬件。判别法：把条目里的公司名换成任意 AI 公司是否仍然成立——成立即与 AI Coding 无关，剔除。模型类条目须写明与编码的关联点（编码基准成绩、被编码 Agent 接入或适配、面向 agent 训练）才收录。主题过关后再看分量：单个产品的 bug/配额类个案、个别开发者吐槽不收，除非已引发多方平台跟进或行业级连锁反应。
+
 ## 核心原则
 
 1. **时间必须核实到发布日，不能把"解读文章日期"当成"原报告日期"**。二手解读要标注"据 XX 解读"，并说明原文发布时间。
@@ -84,15 +88,16 @@ description: 为大厂技术实践与 AI Coding 方法论撰写老板可审阅�
 - 英文（新闻）：`AI coding productivity report`、`agentic coding case study`、`developer productivity AI`、`AI code review benchmark`
 - 方法论/实践（按五层组合检索）：`SDD spec-driven development`、`spec-kit release`、`Kiro spec`、`agentic workflow`、`subagent 编排`、`skills rules 工程化`、`context engineering`、`memory management agent`、`AI code review`、`property-based testing AI`、`formal verification AI code`、`AI coding 团队实践/回滚率`（从业者名 + 工具名，如 `土豆姐 Claude Code`、`Lauren Tan AI coding`）
 - **渠道清单**（多渠道交叉，避免单一信息源；每期至少覆盖 3 类渠道、来源至少 5 个不同域名）：
+  - **头部厂商官方博客（一等渠道，每期先扫）**：OpenAI News、Anthropic News/Engineering、GitHub Blog、Google Developers Blog、Cursor Changelog、JetBrains Blog、Hugging Face Blog、Google DeepMind Blog；与 AI Coding 相关的发文（产品发布、工程文章、客户案例、方法论）优先于社区热帖，官方源当期无相关发文则如实记录、不拿泛 AI 官方发文充数。harness-trends 内可用 `python3 -m harness_trends.vendor_feeds` 一条命令列出窗口内发文（RSS 清单维护在 `harness_trends/vendor_feeds.py`）；
   - **Hacker News**（可脚本化）：Algolia API 按窗口精确检索（`hn.algolia.com/api/v1/search?query=…&tags=story&numericFilters=created_at_i>…,points>30`），按 points 排序，原文链接在条目 `url` 字段；
-  - **X/Twitter**（一等渠道）：官方账号 @AnthropicAI/@ClaudeCodeLog/@OpenAI/@CodexReleases/@Codex_Changelog/@GitHub/@githubchangelog/@GoogleDeepMind/@MicrosoftAI/@PiChangelog/@deepseek_ai；从业者 @swyx/@simonw/@addyosmani/@emollick 等；检索式 `site:x.com <账号或关键词>`，X 趋势页（x.com/i/trending/…）可看开发者情绪与话题面；
-  - **InfoQ**（中英双语，一等渠道）：infoq.cn 的 AI编程/Agent/研发效能 专题与新闻（`site:infoq.cn AI编程 OR Agent OR 研发效能 + 时间限定`）、infoq.com 英文站；特点是产业与协作范式议题（断供、上市、PR 流程变革、大厂实践长文）；
+  - **X/Twitter**：官方账号 @AnthropicAI/@ClaudeCodeLog/@OpenAI/@CodexReleases/@Codex_Changelog/@GitHub/@githubchangelog/@GoogleDeepMind/@MicrosoftAI/@PiChangelog/@deepseek_ai；从业者 @swyx/@simonw/@addyosmani/@emollick 等；检索式 `site:x.com <账号或关键词>`，X 趋势页（x.com/i/trending/…）可看开发者情绪与话题面；
+  - **InfoQ**（中英双语）：infoq.cn 的 AI编程/Agent/研发效能 专题与新闻（`site:infoq.cn AI编程 OR Agent OR 研发效能 + 时间限定`）、infoq.com 英文站；特点是产业与协作范式议题（编码 Agent 接入与断供、PR 流程变革、大厂 AI 编码实践长文）；
   - **Reddit**：r/ClaudeAI、r/ChatGPTCoding、r/CodexAutomation、r/LocalLLaMA、r/programming（`site:reddit.com` + 子版名）；
   - **官方 changelog/发布页**（多数有 RSS，可脚本化）：code.claude.com/docs/en/changelog、learn.chatgpt.com/docs/changelog、pi.dev/changelog、github.blog/changelog、openai.com/index、anthropic.com/news、microsoft.ai/news、blog.google/developers；
   - **arXiv 与研究机构**：cs.SE/cs.AI 论文、METR、DORA、GitClear、Stack Overflow 调查、GitHub Octoverse；
   - **企业工程博客**：Thoughtworks Insights、Netflix/Meta/Uber/Microsoft Eng Blog 的 AI coding 实践文；
   - **社区聚合**：lobste.rs（按 tag）、dev.to、Product Hunt 的 AI coding 类、awesome 列表更新；
-  - **AI×安全/密码学交叉**（OpenAI/Anthropic/Google 的密码学研究、形式化验证突破、AI 能力边界讨论——这类事件同时覆盖能力面与风险面，HN/中文媒体均会热议）；检索词 `AI cryptography breakthrough`、`AI P=NP`、`lattice cryptography AI`、`AI 密码学`；
+  - **AI 能力边界事件（条件收录）**：OpenAI/Anthropic/Google 的密码学、形式化验证等突破，**仅在直接改变编码模型的能力边界或可用性时**才收（如厂商因此调整编码产品的模型策略），并写明与编码的关联；纯安全/攻防/政策讨论不收；
   - **国内动态（必选项：每期至少 2 条国内条目，漏掉即为信息源故障）**：
     - 厂商与产品固定检索词：阿里（Qoder（原通义灵码，2026-05 更名，两个名字都要查）、码上大会）、腾讯 CodeBuddy、字节 Trae、百度文心快码/Comate、DeepSeek 官方动态、智谱；
     - 渠道：阿里云开发者社区（developer.aliyun.com）、腾讯云社区、InfoQ 中文、量子位、机器之心、晚点LatePost、掘金/知乎热榜（区分转述与原文，量化数据尽量回溯官方源）；

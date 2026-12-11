@@ -10,7 +10,7 @@ description: 生成或更新 Harness 市场观察周报（Codex/Claude Code/Pi/D
 | 类别 | 内容 | 谁来做 | 章节 |
 |---|---|---|---|
 | A 脚本采集 | 报告里**所有数字**：Token、下载、贡献者、插件数、活跃用户披露、新功能原文 | `run_report.py` 一条命令 | §2 |
-| B 网络检索 | 四家本周新功能的第三方报道与官方发布说明交叉材料；Top 10 新应用的定位核实；AI Coding 行业资讯（tech-briefing 方法论） | Agent 联网搜索 | §3 |
+| B 网络检索 | 四家本周新功能的第三方报道与官方发布说明交叉材料；Top 10 新应用的定位核实；AI Coding 行业资讯（先跑 `python3 -m harness_trends.vendor_feeds` 扫头部厂商官方源，再按 tech-briefing 方法论检索） | Agent 联网搜索 | §3 |
 | C Agent 生成 | 本周新功能中文摘要（features）、洞察（借鉴价值/共性需求）、takeaways（结尾总结）、网络检索核实结论 → `data/editorial/<窗口结束日>.json`；Top 10 应用类型标注 → `data/app_types.json`；AI Coding 行业资讯 → `industry_briefing` | Agent 按规则撰写 | §4 |
 
 每周流程固定顺序：**A 采集 → B 检索 → C 写笔记 → A' 重跑嵌入 → 校验 → 提交推送**。
@@ -230,8 +230,10 @@ HTML「Harness Top10 插件观察」的功能介绍列优先用中文：键=插�
 - **国内动态为硬性要求：每期至少 2 条国内条目**（阿里 Qoder/码上大会、腾讯 CodeBuddy、字节 Trae、百度文心快码等厂商动态与用户量/营收/获奖数据；通义灵码已更名 Qoder，两个名字都要检索；渠道含阿里云开发者社区、腾讯云社区、InfoQ中文、量子位、机器之心、晚点；大会日历：码上嘉年华、云栖、AICon、中国AI智能体大会、乌镇、re:Invent）。
 - **渠道要求（每期至少覆盖3类渠道、来源≥5个不同域名，条目目标5–10条）**：Hacker News（Algolia API 按窗口+points>30 精确检索，可脚本化）、**X**（官方账号 @AnthropicAI/@CodexReleases/@PiChangelog/@deepseek_ai 等与从业者 @swyx/@addyosmani 等，`site:x.com` 检索+趋势页）、**InfoQ 中英文**（AI编程/Agent/研发效能专题，产业与协作范式议题）、Reddit（r/ClaudeAI、r/ChatGPTCoding、r/CodexAutomation、r/LocalLLaMA）、官方 changelog/RSS（code.claude.com、learn.chatgpt.com、pi.dev、github.blog）、arXiv 与研究机构（METR/DORA/GitClear/Octoverse）、企业工程博客（Thoughtworks/Netflix/Meta）、社区聚合（lobste.rs、dev.to、Product Hunt）、中文媒体（InfoQ中文/量子位/机器之心/晚点，区分转述与原文）。
 - **内容构成=新闻+方法论混排**（方法论按 tech-briefing 的五层分类每周挑有动静的：需求/规格层（SDD、spec-kit/Kiro）、执行层（agentic 工作流、subagent 编排、skills/rules 工程化、多仓工作区）、上下文层（context engineering、记忆管理）、质量层（AI 代码评审、属性测试与形式化验证）、团队层（知名团队/从业者规模化实践及其交付/回滚数据））。从业者分享标注「实践分享」，量化与可落地步骤必须有，概念不复读；无本周新发布的方法论主题可标「方法论背景，非本周新闻」收录。
-- **宏观性门槛（硬性）**：条目必须是行业级动态或洞察——市场规模/统计/预测、价格与竞争格局变化、跨厂商的范式迁移、平台生态级事件、有量化结论的业界研究、监管与标准。**不收单个产品的 bug/配额/琐碎功能点或个别开发者吐槽**（如某厂商某功能异常、成本翻倍类个案），除非已引发多方平台跟进或行业级连锁反应。
-- 优先覆盖：新编码模型发布与定价、平台汰换、量化生产力研究、大厂 AI Coding 实践、当周方法论动态。数字必须来自来源原文，不自行推算。
+- **主题门槛（硬性，第一道关）**：每条必须直接属于 AI Coding——编码 Agent/Harness/IDE/CLI 的工具产品动态、编码模型发布与评测、AI 编码的量化研究与企业落地实践、研发方法论（规格/执行/上下文/质量/团队五层）。**不收泛 AI 新闻**：融资/IPO/估值、监管立法、AI 安全政策与攻防评测、非编码领域的模型与科研突破、算力芯片硬件。判别法：把条目里的公司名换成任意 AI 公司是否仍然成立——成立即与 AI Coding 无关，剔除。模型类条目须写明与编码的关联点（编码基准成绩、被编码 Agent 接入或适配、面向 agent 训练）才收录。
+- **头部厂商官方源优先（每期必扫，写资讯前第一步）**：先跑 `python3 -m harness_trends.vendor_feeds`（默认取当前快照窗口，列出各官方源窗口内发文，`*` 仅为标题疑似 AI Coding 的提示），逐条过 OpenAI News、GitHub Blog、Google Developers Blog、Cursor Changelog、JetBrains Blog、Hugging Face Blog、Google DeepMind Blog，再人工打开脚本提醒的无 RSS 官方页：Anthropic News/Engineering、Claude Code/Codex/Pi Changelog、DeepSeek Harness Releases，以及国内官方源（阿里云开发者社区、Qoder/Qwen 官博、腾讯云 CodeBuddy、Trae 更新日志）。官方源中与 AI Coding 相关的发文（产品发布、工程文章、客户案例、方法论）优先级高于社区热帖；官方源当期无相关发文则如实记录（如「Anthropic 本期无 AI Coding 发文」），**不用泛 AI 官方发文（融资、监管、安全声明、非编码研究）充数**。HN/Reddit/X 等社区渠道只作补充。
+- **宏观性门槛（硬性，第二道关）**：在 AI Coding 主题内，条目须是值得同行关注的动态或洞察——工具产品的重大发布与形态变化、编码模型发布与评测结果、有量化结论的研究与企业落地实践、跨厂商的范式迁移、与 AI Coding 直接相关的协作规范（如开源项目的 AI 贡献政策）。**不收单个产品的 bug/配额类个案或个别开发者吐槽**（如某功能异常、成本翻倍类投诉），除非已引发多方平台跟进或行业级连锁反应。
+- 优先覆盖：头部厂商官方博客的 AI Coding 发文、新编码模型发布与定价、平台汰换、量化生产力研究、大厂 AI Coding 实践、当周方法论动态。数字必须来自来源原文，不自行推算。
 - 无合适材料时整组留空（`[]` 或缺省），报告自动省略该节，不阻塞。
 
 ### 4.7 Top 10 应用类型标注（`data/app_types.json`，随窗口增量维护）
