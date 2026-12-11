@@ -47,25 +47,25 @@
 
 ## 四、AI Coding 行业资讯
 
-1）OpenAI官博12-08案例：Perplexity用Codex承担写代码、测试、评审与PR安全检查，远程开发实例可从手机、Slack触发并产出PR；编码Agent正接管软件开发生命周期（来源：https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/ ）
+1）GitHub 12-07拆解Copilot Fusion：逐轮选择模型、工作流与推理强度；经验是长且可验证的任务才用多模型工作流、对话型任务单模型更优，根模型独占上下文以保缓存命中；编码Agent评测17款居首（来源：https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost ）
 
-2）GitHub 12-07宣布Copilot Fusion全量可用：逐轮选择模型、工作流与推理强度，编码Agent独立评测17款中居首，单任务成本约为Claude Code的三分之一；建议底座引入按轮路由（来源：https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost ）
+2）方法论背景：deepsense《Harness工程9模式》12-08登HN——仓库即知识库（AGENTS.md）、按需加载上下文、可发现的校验菜单、带重试上限的验证闭环、把反复踩坑沉淀为技能；建议底座逐项对照（来源：https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ ）
 
-3）Hugging Face 12-07发布Harness Adapters：为特定harness训练LoRA权重，Inkling 2 Mini配Pi适配器后Terminal-Bench 2.1由56.2%提至70.8%；建议把harness适配纳入模型评测（来源：https://huggingface.co/blog/harness-adapters-for-all ）
+3）Hugging Face 12-07发布Harness Adapters（按harness训练LoRA权重）：Inkling 2 Mini配Pi适配器后Terminal-Bench 2.1由56.2%升至70.8%；建议把harness适配纳入模型评测（来源：https://huggingface.co/blog/harness-adapters-for-all ）
 
-4）JetBrains 12-09解读Rust项目LLM政策（5个团队采用）：AI生成代码须事先征得评审人同意且限于非关键改动，文档须人写、公开评论中的AI文字须标注；建议开源协作借鉴其同意制（来源：https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/ ）
+4）Hugging Face 12-09开源recall-eval：用Claude Code、Codex、pi等真实编码Agent会话（中英葡三语676题）评测记忆工具的召回，附零依赖评分器与基线工具；建议底座记忆模块接入该基准（来源：https://huggingface.co/blog/recall-eval ）
 
-5）Cursor 12-07发布多人协作Cloud Agents：在Slack、Teams、GitHub PR中@一下即可让同事补上下文或转向，Agent以团队服务账号运行并按转向者鉴权计费；编码Agent正走向团队协作（来源：https://cursor.com/changelog/multiplayer-slack ）
+5）JetBrains 12-10总结语义代码检索接入编码Agent：只暴露搜索命令不够，Agent默认用grep，不写清何时用、何时跳过就会弃用或陷入宽泛查询循环；需以轮数、时延、成本基准验证收益（来源：https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/ ）
 
-6）Google 12-09试点AI Ultra订阅直连第三方编码Agent：Amp、OpenCode、Pi等7家免API key使用Gemini 4并享独立月度额度（至2027-01-09）；订阅打包成为模型分发新渠道（来源：https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/ ）
+6）JetBrains 12-09解读Rust项目LLM政策（5个团队采用）：AI生成代码须事先征得评审人同意且限于非关键改动，文档须人写、公开评论中的AI文字须标注；建议开源协作借鉴其同意制（来源：https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/ ）
 
-7）量子位12-09发布《2026 AI十大趋势》，列「Harness开放」：上下文管理、任务调度、进度保存、错误恢复经开源框架与托管服务开放，持续运行成智能体基础能力；建议底座聚焦业务逻辑与结果验收（来源：https://www.csdn.net/article/2026-12-10/172173624 ）
+7）OpenAI官博12-08案例：Perplexity用Codex承担写代码、测试、评审与PR安全检查，远程开发实例可从手机、Slack触发并产出PR；编码Agent正接管软件开发生命周期（来源：https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/ ）
 
-8）阿里12-04开源Qwen4-35B-A3B：35B总参/3B激活、百万Token上下文，3-bit量化18GB内存可本地跑；pi实测需在系统提示自报模型身份才正常推理，自托管编码Agent建议纳入适配评测（来源：https://www.ithome.com/1/036/777.htm ）
+8）量子位12-09发布《2026 AI十大趋势》，列「Harness开放」：上下文管理、任务调度、进度保存、错误恢复经开源框架与托管服务开放，持续运行成智能体基础能力；建议底座聚焦业务逻辑与结果验收（来源：https://www.csdn.net/article/2026-12-10/172173624 ）
 
-9）Knuth 12-03圣诞讲座开讲「Claude与计算机程序设计艺术」：称AI工具一年前不可靠、如今大有帮助；据与会者记录，AI辅助提交的勘误邮件从17条增至200余条（HN 1106分）；建议把AI勘误纳入评审（来源：https://mlq.ai/news/donald-knuth-devotes-his-annual-christmas-lecture-to-anthropics-claude ）
+9）阿里12-04开源Qwen4-35B-A3B：35B总参/3B激活、百万Token上下文，3-bit量化18GB内存可本地跑；pi实测需在系统提示自报模型身份才正常推理，自托管编码Agent建议纳入适配评测（来源：https://www.ithome.com/1/036/777.htm ）
 
-10）实践观察12-06（HN 695分）：珊瑚保育等一线人员零代码基础，已用Agent自建标注、筹款等工具；作者判断「不主动走近用户，用户就去找Claude」；建议产品前置自助构建能力（来源：https://fig.blue/posts/they-are-vibecoding-in-the-field/ ）
+10）Knuth 12-03圣诞讲座开讲「Claude与计算机程序设计艺术」：称AI工具一年前不可靠、如今大有帮助；据与会者记录，AI辅助提交的勘误邮件从17条增至200余条（HN 1106分）；建议把AI勘误纳入评审（来源：https://mlq.ai/news/donald-knuth-devotes-his-annual-christmas-lecture-to-anthropics-claude ）
 
 ## 五、口径与来源
 
