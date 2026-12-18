@@ -1,6 +1,6 @@
 # AI Harness 市场观察周报
 
-数据窗口：2026-12-04 — 2026-12-10
+数据窗口：2026-12-11 — 2026-12-17
 
 详细报告：https://harness.mise.fun
 
@@ -8,10 +8,10 @@
 
 | Harness | 周 Token 使用量（万亿） | OpenRouter市场份额 | 周下载量 | 开源贡献者 | 插件数量 | 本周新功能 | 洞察和行动 |
 |---|---|---|---|---|---|---|---|
-| Claude Code | 17.63T（**↑37.3%**） | 23.5% | 1,264.6万（**↓3.7%**） | 57 | 658 | 1）/workflows 断点续跑：失败或手动停止的工作流按 p 恢复，已完成的 agent 不重跑（2.1.345）<br>2）被安全护栏标记为密码分析的消息自动切换降级模型：Fable 5.2→5.1、Opus 5.5→Opus 5（2.1.345）<br>3）Code Mode 新增 Remote Control、/background 与 /fork；远程会话可实时查看运行中命令输出（2.1.339）<br>4）终端 /plugin install <git 地址>：粘贴 git@/https/owner-repo 即装即用（2.1.337） | 洞察：<br>1）工作流断点续跑：编排层补上失败恢复语义，已完节点不重跑是幂等恢复的关键取舍<br>2）密码分析消息自动降级模型：安全策略从提示层下沉到模型路由层，策略可执行化<br>行动：<br>可借鉴工作流幂等续跑与策略化模型切换，底座把失败恢复（已完节点不重跑）与安全路由（按消息类别降级模型）做成编排内建能力（计划 2026-12-24 前） |
-| Pi | 8.82T（**↑28.6%**） | 11.8% | 1,017.6万（**↑20.6%**） | 312 | 5,461 | 1）/login google-ai-ultra：Ultra 订阅直连 Gemini 4 Hydrogen/Neon/Carbon 与 3.5 Flash-Lite，走计划独立月度额度（1.9.0，12-09）<br>2）codemode api() 工具查询：脚本按命名空间/名称/搜索查找工具签名，MCP 工具一并列出（1.9.0）<br>3）Radius memberships 上线：Radius 以 Inference 起步扩展 pi 生态（1.9.1，12-10）<br>4）系统提示新增 model 段并跟随模型切换：修复 Qwen4 35B A3B 约半数 agent 轮次跳过推理的问题（1.9.1） | 洞察：<br>1）订阅计划直连：个人订阅成为模型分发渠道，终端 agent 变成订阅额度的消费端<br>2）model 段进系统提示：模型自知身份成为工程细节，直接改变小模型的推理行为<br>行动：<br>可借鉴 api() 工具自省与 model 自述段，底座把工具发现做成脚本可查询的一等接口、按模型身份定制系统提示（计划 2026-12-18 前） |
-| Codex | 3.02T（**↑10.7%**） | 4.0% | 2,933.3万（**↑5.7%**） | 479 | 1,335 | 1）codex exec --cloud：脚本/CI 直接运行 Cloud 任务、恢复既有线程并以 JSON 流式取回结果（0.175.0，12-09）<br>2）Agent Plugins 可在 plugin.json 声明 hooks，复用既有 hook 审批流（0.175.0）<br>3）/diff 展示整个 worktree 的已暂存/未暂存/未跟踪变更，子目录下亦然（0.175.0）<br>4）自定义模型提供方的速率限制可在 /status 查看；legacy codex cloud/apply 命令移除（0.175.0） | 洞察：<br>1）exec --cloud 打通脚本与云端执行面：无人值守管道从本地 CLI 直达云端 agent<br>2）插件声明 hooks：扩展点从工具升级为生命周期钩子，生态可控性增强<br>行动：<br>可借鉴 exec --cloud 的脚本化云端执行与插件级 hooks，底座提供无人值守云端任务 API（可恢复线程+JSON流）与插件生命周期扩展点（计划 2026-12-28 前） |
-| DeepSeek Harness | 2.48T（**↑5.1%**） | 3.3% | 71.2万（**↑2.0%**） | 56 | 15,381 | 1）会话续跑插件（实验性）：重启后自动或显式确认续跑被中断的会话（0.2.3-alpha.4，12-05）<br>2）Environment 插件基础能力：经 SSH 让文件读写、搜索、Shell 与程序化调用在远端主机上遵循沙箱策略执行<br>3）IM 生态扩展：新增 Telegram 适配器（机器人+用户账号、流式回复）、飞书/QQ 机器人扫码绑定、QQ 合并转发解析<br>4）桌面端更新渠道分正式/开发/每日构建三档；工作区菜单一键归档全部会话 | 洞察：<br>1）SSH 远端沙箱：执行面从本机扩展到远端主机且沙箱策略随行，远程执行与安全边界同版落地<br>2）会话续跑+IM 适配器：断点恢复与消息渠道入口两块高频拼图同版补齐<br>行动：<br>可借鉴 SSH 远端受控执行与会话续跑，底座支持策略随行的远端执行环境与中断会话的幂等恢复（计划 2026-12-26 前） |
+| Claude Code | 18.91T（**↑7.2%**） | 20.8% | 1,477.2万（**↑21.9%**） | 57 | 2,129 | 1）/eval-builder（beta）：用历史 PR 回放检验 /code-review 效果，验证 REVIEW.md 调整是否更准（2.1.347，12-14）<br>2）/code-review --stack：一次评审整条堆叠分支链、发现按分支归类，--comment 时回到各自 PR（2.1.352，12-17）<br>3）MCP 工具参数级权限：可对单个参数写 deny/ask 规则，如 mcp__github__create_pull_request(repo:acme*)（2.1.352）<br>4）pluginRedirects 托管设置：组织可把用户从某插件重定向到自管市场里审核过的副本（2.1.352） | 洞察：<br>1）eval-builder 把评审规则当假设：用历史 PR 回放验证规则改动，规则也要过回归评测<br>2）参数级权限与插件重定向：治理从「整个工具」下沉到参数与组织策略层<br>行动：<br>可借鉴 /eval-builder 的历史回放评测与参数级权限规则，底座把评审与规则变更纳入回归评测，并提供工具参数粒度的权限控制与插件重定向治理（计划 2026-12-30 前） |
+| Pi | 11.59T（**↑31.3%**） | 12.8% | 1,076.4万（**↑1.9%**） | 313 | 5,623 | 1）GPT-6.3 Astra 上线 openai 与 openai-codex provider（不支持 off 思考档，1.10.0，12-11）<br>2）待就绪命名空间：codemode 脚本不再等 MCP 服务器连上才启动，仅调用其工具时等待（至多 1 分钟）（1.10.0）<br>3）llama.cpp 思考档位读自 chat template（如 Qwen3.8 的 low/medium/xhigh），选档即开思考（1.10.0）<br>4）长转录渲染提速：5 万行一帧约 8ms（原 57ms），非 ASCII 文本换行快约 8 倍（1.10.0） | 洞察：<br>1）待就绪命名空间：把「工具还没到」做成一等状态，慢速 MCP 不再阻塞脚本启动<br>2）思考档位交给 chat template 声明：模型自述推理档位，harness 不再硬编码<br>行动：<br>可借鉴待就绪命名空间与模板自述思考档位，底座把延迟就绪的工具做成可等待的一等对象、推理档位由模型元数据驱动（计划 2026-12-25 前） |
+| Codex | 5.17T（**↑71.2%**） | 5.7% | 3,319.1万（**↑12.3%**） | 478 | 1,408 | 1）/goal 与 Persistent 模式：先发目标再发任务，Tab 可在 Agent 休眠时改向当前轮（0.178.0，12-15）<br>2）新会话默认 GPT-6.3 Astra（符合条件且未配置模型的账户），可选「Try in this thread」仅当前线程切换（0.178.0）<br>3）/status 显示月度支出，达支出限额 70% 与 85% 时预警（0.178.0）<br>4）codex exec --json 补齐工具调用、钩子提示与子 Agent 活动事件，并给警告打标便于脚本区分（0.178.0） | 洞察：<br>1）Persistent 模式：Agent 围绕目标自主工作并在休眠中接受改向，长任务从连续 prompting 转为目标驱动<br>2）支出可见性进 CLI：月度限额预警让 Agent 用量的成本治理前移到工具层<br>行动：<br>可借鉴 /goal 目标驱动与支出预警，底座支持可休眠、可改向的目标级长任务，并把预算阈值做成运行时提醒（计划 2026-12-31 前） |
+| DeepSeek Harness | 3.30T（**↑33.3%**） | 3.6% | 83.3万（**↑17.6%**） | 59 | 16,018 | 1）0.3.0 进入 RC（12-12）：新增 MCP 与 CLI 连接器管理，统一账号授权、按需加载 MCP 工具，可从 Codex 与 Claude Code 导入 MCP 服务器<br>2）侧栏对话（实验性）：/side 从当前会话派生，在右侧栏继续对话，支持重命名、归档与重开（0.3.0-rc.1）<br>3）导入 DeepSeek 会话并提供「聊天模式」：把已登录 DeepSeek 账号的历史对话带入 Harness（0.3.0-alpha.1，12-11）<br>4）待办提醒（默认关闭）：任务清单久未更新时提醒智能体核对进度；对话中可用 @ 引用已安装插件（0.3.0-rc.1） | 洞察：<br>1）从 Codex 与 Claude Code 导入 MCP 配置：迁移成本被产品化，连接器层成为争夺入口<br>2）待办提醒与 @ 引用插件：给 Agent 加上「自我进度核对」与「感知自身扩展」的原语<br>行动：<br>可借鉴 MCP 配置跨 Agent 导入与待办自检提醒，底座提供迁移工具与任务清单的进度自检钩子（计划 2026-12-29 前） |
 
 **官方披露**
 
@@ -20,56 +20,58 @@
 
 ## 二、Token使用情况（行业）
 
-- 四家周Token总量 31.95T（环比+28.9%）；周请求总量 3.05亿；份额第一 Claude Code 55.2%；Token环比变化最大 Claude Code +37.3%
+- 四家周Token总量 38.97T（环比+22.0%）；周请求总量 3.25亿；份额第一 Claude Code 48.5%；Token环比变化最大 Codex +71.2%
 
 ### 模型使用量及占比
 
 | Harness | 周 Token 使用量 | 样本内 Token 占比 | Token 使用量周环比 | 占比周变化（百分点） | 周模型请求量 |
 |---|---|---|---|---|---|
-| Claude Code | 17.63T | 55.2% | +37.3% | +3.4 | 1.46亿 |
-| Pi | 8.82T | 27.6% | +28.6% | -0.1 | 1.01亿 |
-| Codex | 3.02T | 9.4% | +10.7% | -1.6 | 4,113.1万 |
-| DSH | 2.48T | 7.8% | +5.1% | -1.8 | 1,666.9万 |
+| Claude Code | 18.91T | 48.5% | +7.2% | -6.7 | 1.46亿 |
+| Pi | 11.59T | 29.7% | +31.3% | +2.1 | 1.12亿 |
+| Codex | 5.17T | 13.3% | +71.2% | +3.8 | 4,819.0万 |
+| DSH | 3.30T | 8.5% | +33.3% | +0.7 | 1,885.3万 |
 
 ### 近四周 Token 使用量趋势（连续七天窗口，Token）
 
-| Harness | 11-19 | 11-26 | 12-03 | 12-10 |
+| Harness | 11-26 | 12-03 | 12-10 | 12-17 |
 |---|---|---|---|---|
-| Claude Code | 11.14T | 11.55T | 12.84T | 17.63T |
-| Pi | 4.92T | 6.44T | 6.86T | 8.82T |
-| Codex | 2.91T | 3.39T | 2.73T | 3.02T |
-| DSH | 2.33T | 2.62T | 2.36T | 2.48T |
+| Claude Code | 11.55T | 12.84T | 17.63T | 18.91T |
+| Pi | 6.44T | 6.86T | 8.82T | 11.59T |
+| Codex | 3.39T | 2.73T | 3.02T | 5.17T |
+| DSH | 2.62T | 2.36T | 2.48T | 3.30T |
 
 ## 三、OpenRouter Top 10 动向
 
-- 本周 Top 10 无新增应用。
-- **本周增长最多**：Claude Code（第1名 · 周 Token 17.63T，环比↑37.3%）——CLI：Anthropic 官方编码 agent，npm CLI + Agent SDK 双形态
+- **新进入 Top 10**：Portkey AI（第9名 · 周 Token 2.02T）——服务：AI 网关/控制平面：路由、缓存、守护与可观测，面向企业 LLM 流量
+  - 集成视角：托管API网关，可作推理接入层而非执行引擎
+- **本周增长最多**：Codex（第5名 · 周 Token 5.17T，环比↑71.2%）——CLI：OpenAI 开源 Rust CLI（npm @openai/codex），另有 SDK
+- **退出 Top 10**：OpenHands（上期第10名）
 
 ## 四、AI Coding 行业资讯
 
-1）GitHub 12-07拆解Copilot Fusion：逐轮选择模型、工作流与推理强度；经验是长且可验证的任务才用多模型工作流、对话型任务单模型更优，根模型独占上下文以保缓存命中；编码Agent评测17款居首（来源：https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost ）
+1）Go团队12-14披露：近三个月CL数量同比翻倍以上，「随意贡献」增至三倍而合入率降至30%；新规要求贡献者自查并理解自己的贡献、AI不得列为共同作者、CL描述须手写摘要；建议开源协作对标（来源：https://go.dev/blog/llm-era ）
 
-2）方法论背景：deepsense《Harness工程9模式》12-08登HN——仓库即知识库（AGENTS.md）、按需加载上下文、可发现的校验菜单、带重试上限的验证闭环、把反复踩坑沉淀为技能；建议底座逐项对照（来源：https://deepsense.ai/blog/harness-engineering-for-coding-agents-9-patterns-for-more-reliable-ai-assisted-development/ ）
+2）JetBrains 12-16实验：让不同厂商的模型互评代码，有人把关评论是否采纳时，Astra与Fable交叉评审多救回11.1%（同厂商6.3%）；无人把关会改坏更多、净收益为零；建议评审加一道人工过滤（来源：https://blog.jetbrains.com/research/2026/12/multi-code-review/ ）
 
-3）Hugging Face 12-07发布Harness Adapters（按harness训练LoRA权重）：Inkling 2 Mini配Pi适配器后Terminal-Bench 2.1由56.2%升至70.8%；建议把harness适配纳入模型评测（来源：https://huggingface.co/blog/harness-adapters-for-all ）
+3）OpenAI官博12-15案例：Meesho用GPT-6.1 Sol与Codex SDK构建mReview，多个Agent分头找缺陷，再由独立Agent沿调用链取证，无代码佐证的发现不进PR，低风险PR由AI放行；建议评审先取证（来源：https://openai.com/business/customer-stories/meesho-code-review-codex/ ）
 
-4）Hugging Face 12-09开源recall-eval：用Claude Code、Codex、pi等真实编码Agent会话（中英葡三语676题）评测记忆工具的召回，附零依赖评分器与基线工具；建议底座记忆模块接入该基准（来源：https://huggingface.co/blog/recall-eval ）
+4）实践分享：Oxide 12-14发布技术评审RFD（HN 513分）——产物须为人可读而非只为执行、提交前充分自查以减轻评审负担、评审意见属个人写作不得由LLM生成；建议把自查纳入评审门禁（来源：https://rfd.shared.oxide.computer/rfd/0801 ）
 
-5）JetBrains 12-10总结语义代码检索接入编码Agent：只暴露搜索命令不够，Agent默认用grep，不写清何时用、何时跳过就会弃用或陷入宽泛查询循环；需以轮数、时延、成本基准验证收益（来源：https://blog.jetbrains.com/ai/2026/12/building-a-rag-pipeline-for-semantic-code-search-a-developer-diary-and-field-notes-2/ ）
+5）GitHub 12-16发布Copilot Evals指南：把技能的职责、好结果的样子与成功标准写成eval，先跑出问题再修技能，并跨模型比较同一技能的表现；建议给底座技能配回归eval（来源：https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/ ）
 
-6）JetBrains 12-09解读Rust项目LLM政策（5个团队采用）：AI生成代码须事先征得评审人同意且限于非关键改动，文档须人写、公开评论中的AI文字须标注；建议开源协作借鉴其同意制（来源：https://blog.jetbrains.com/rust/2026/12/09/rust-llm-policy/ ）
+6）GitHub 12-17提出software factory：把团队标准、检查与评审固化成Agent全天运行的流程，由人定方向、审结果；Copilot Fusion较Claude Code+Opus 5.5 Max成本低58%、能耗低41%（来源：https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/ ）
 
-7）OpenAI官博12-08案例：Perplexity用Codex承担写代码、测试、评审与PR安全检查，远程开发实例可从手机、Slack触发并产出PR；编码Agent正接管软件开发生命周期（来源：https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex/ ）
+7）JetBrains 12-17发布Rust生态现状：80%的Rust开发者每周使用终端AI Agent（其他开发者73%），59%在工作中用Rust；终端Agent已成主流开发方式，建议默认纳入研发流程设计（来源：https://blog.jetbrains.com/rust/2026/12/17/state-of-rust-2026/ ）
 
-8）量子位12-09发布《2026 AI十大趋势》，列「Harness开放」：上下文管理、任务调度、进度保存、错误恢复经开源框架与托管服务开放，持续运行成智能体基础能力；建议底座聚焦业务逻辑与结果验收（来源：https://www.csdn.net/article/2026-12-10/172173624 ）
+8）OpenAI 12-11发布GPT-6.3 Astra：Terminal-Bench 4.1得67.3%，高于Opus 5.5与Fable 5.2，单任务成本4.40美元约为Fable的十分之一；建议把它纳入编码底座模型评测（来源：https://openai.com/index/introducing-gpt-6-3-astra/ ）
 
-9）阿里12-04开源Qwen4-35B-A3B：35B总参/3B激活、百万Token上下文，3-bit量化18GB内存可本地跑；pi实测需在系统提示自报模型身份才正常推理，自托管编码Agent建议纳入适配评测（来源：https://www.ithome.com/1/036/777.htm ）
+9）DeepSeek 12-12开源V4.1-Flash-1214：Requesty实测129个真实Go后端任务解出87.6%，与Sonnet 5.5、GPT-6 Astra并列第4，单任务0.13美元、比前三名便宜7.7到30倍；建议纳入评测（来源：https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214 ）
 
-10）Knuth 12-03圣诞讲座开讲「Claude与计算机程序设计艺术」：称AI工具一年前不可靠、如今大有帮助；据与会者记录，AI辅助提交的勘误邮件从17条增至200余条（HN 1106分）；建议把AI勘误纳入评审（来源：https://mlq.ai/news/donald-knuth-devotes-his-annual-christmas-lecture-to-anthropics-claude ）
+10）JetBrains 12-17发文：Qwen4-35B-A3B可在12GB GPU上以FP8满编码质量运行、上下文达50万token，Junie Local已开放试用；国产模型做本地编码Agent建议实测（来源：https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/ ）
 
 ## 五、口径与来源
 
-- **周 Token 使用量**：OpenRouter app-rankings 数据集，canonical app ID，窗口 2026-12-04 — 2026-12-10；只含OpenRouter可归因渠道，不代表全市场用量。Source: OpenRouter (openrouter.ai/apps), CC BY 4.0.
+- **周 Token 使用量**：OpenRouter app-rankings 数据集，canonical app ID，窗口 2026-12-11 — 2026-12-17；只含OpenRouter可归因渠道，不代表全市场用量。Source: OpenRouter (openrouter.ai/apps), CC BY 4.0.
 - **OpenRouter市场份额**：该应用周Token ÷ 榜单全部应用周Token合计，非四家内部占比（本轮已取得 200 个应用）。
 - **周下载量**：npm downloads API 逐日加总的主包七天下载，含更新、CI 与重复下载，不等于活跃用户。
 - **开源贡献者**：官方公开仓库的 GitHub contributors 数量（非匿名账号，与官网UI同口径）；仅统计公开官方仓库，闭源/内部镜像开发不计入。
