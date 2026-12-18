@@ -20,7 +20,7 @@ from harness_trends.user_disclosures import collect_user_disclosures, apply_popu
 from harness_trends.marketplaces import collect_marketplaces
 from harness_trends.plugin_rankings import collect_plugin_rankings
 from harness_trends.changelog import collect_product_updates
-from harness_trends.markdown_report import render_markdown
+from harness_trends.markdown_report import MD_CHAR_BUDGET, render_markdown
 from harness_trends.report_index import render_report_index
 from harness_trends.executive import NAMES
 
@@ -314,6 +314,9 @@ def main():
     atomic_json(ROOT/'data/latest.json',run)
     page=render(run,config)
     markdown=render_markdown(run,config)
+    # 报告照常落盘，但 latest.md 是一页纸简报：超预算要在发布前精简编辑内容（deploy_report.py 会拒发）。
+    if len(markdown) > MD_CHAR_BUDGET:
+        print(f'注意：latest.md 共 {len(markdown)} 字符，超过 {MD_CHAR_BUDGET} 上限，发布前需精简编辑内容',file=sys.stderr,flush=True)
     publish_reports(reports,run,page,markdown,run_id)
     print(f'完成：{reports/"latest.html"}、{reports/"latest.md"} 与 {reports/"index.html"}；归档：{reports/"archive"/str(end)}',flush=True)
     print(f'运行快照：data/runs/{run_id}.json；GitHub实时请求 {client.github_calls} 次',flush=True)

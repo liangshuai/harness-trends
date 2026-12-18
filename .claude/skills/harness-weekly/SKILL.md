@@ -47,6 +47,7 @@ python3 -m unittest discover -s tests    # 副本内运行会自动跳过与仓�
 4. **口径不混排**：OpenRouter 渠道量 ≠ 全市场；活跃用户只列官方披露（合计与单品分开、只计一次）；四家插件目录口径不同不横向排名；厂商披露与估算情景分列。
 5. **全留档**：原始响应、缓存、run JSON、报告全部进 git；历史披露保留原披露日期，不重写成本周数据。
 6. 密钥只经 `.env` 进请求头，绝不进报告、快照或 git。
+7. **`reports/latest.md` 总字符数 ≤ 5000**（按字符计，`harness_trends.markdown_report.MD_CHAR_BUDGET`）：MD 是一页纸简报，完整内容在 HTML。超限由测试与 `deploy_report.py` 发布前校验拦截。预算分配：汇总表 ≤1850（每家新功能 3 条、每条 ≤40 字；洞察 2 条、每条 ≤30 字；行动 ≤40 字）、Token 节 ≈713（固定）、Top 10 动向 ≈300（固定）、行业资讯 10 条 ≤1650（每条 ≤85 字，含来源链接）、口径与来源 ≈435（固定）。
 
 ---
 
@@ -176,14 +177,14 @@ for pid,u in r['product_updates'].items():
 
 ### 4.2 逐字段生成规则
 
-- **features**（数组，每家 3–4 条，中文）：本周新功能列的内容，**AI 从脚本采集的官方发布原文要点中总结挑选**最重要的几个，每条一个功能点；
+- **features**（数组，每家 3 条、每条 ≤40 字，中文）：本周新功能列的内容，**AI 从脚本采集的官方发布原文要点中总结挑选**最重要的几个，每条一个功能点（条数与字数受 latest.md 5000 字符总上限约束）；
   - 写法公式：`<功能名/能力>：<做了什么/对用户的价值>`，如 `"Agent Command Center（codex agents --no-daemon）集中管理多个 agent，未读结果标记"`；
   - 必须能在该家 releases/changelog 原文中找到对应依据（§3 核实过）；不含用量数字；
   - 无编辑笔记的周次自动降级为脚本原文摘录（`1）<版本>：<英文原文截断>`），优先级在 `metrics.feature_lines`。
-- **insight**（数组，每家 2 条，中文，简要）：洞察列内容——**值得同行借鉴的价值点与共性需求**，只挑最重要的，一句话一条；
+- **insight**（数组，每家 2 条、每条 ≤30 字，中文，简要）：洞察列内容——**值得同行借鉴的价值点与共性需求**，只挑最重要的，一句话一条；
   - 写法公式：`<点子>：<为什么值得借鉴/是什么共性需求>`，如 `"无人值守权限策略值得借鉴：把不可判定权限显式降级为「拒绝并继续」，是自动化场景的通用解法"`；
   - 只谈功能设计层面，不写数据涨跌（表下已注明第三方数据波动无法溯源）。
-- **action**（每家 1 句，中文，简要）：「行动」内容——**可借鉴到企业级Agent通用底座的点**，一句话，紧跟该家洞察之后渲染；
+- **action**（每家 1 句、≤40 字，中文，简要）：「行动」内容——**可借鉴到企业级Agent通用底座的点**，一句话，紧跟该家洞察之后渲染；
   - 写法公式：`可借鉴<功能点>，<对底座的具体做法/价值>`，如 `"可借鉴会话统一配置（--settings）与无人值守权限策略，做底座的集中配置下发与可审计的权限管理"`；
   - 不用"受X启发"类措辞，直接陈述借鉴点；不复述数据；
   - **action_due**（日期字符串，与 action 配套）：行动时间计划，按难易在**窗口结束后 7~30 天**内选定（简单的早、复杂的晚），渲染为 `（计划 <日期> 前）` 追加在行动句后；一次选定写入本文件，不随渲染随机变化（保证报告可复现）。
@@ -223,7 +224,7 @@ HTML「Harness Top10 插件观察」的功能介绍列优先用中文：键=插�
 - **时间必须核实到原文发布日**，不把解读文章日期当原报告日期；二手解读标注「据 XX 解读」。
 - **不虚构时间承诺**：指引用「建议优先对标 X」「应增加 Y 检查」等可执行动作，不写「本周可做」。
 - **条目结构**（写进 editorial 顶层 `industry_briefing` 数组，每期 3–10 条）：
-  - `text`：**50–100 字单句** = 谁 + 日期 + 事件 + 关键数字/做法 + 一句指引（「建议…」），不用分点、不写补充段；
+  - `text`：**50–85 字单句** = 谁 + 日期 + 事件 + 关键数字/做法 + 一句指引（「建议…」），不用分点、不写补充段（latest.md 总量 ≤5000 字符，资讯 10 条时每条控制在 85 字内）；
   - `sources`：该条核实用到的 URL（渲染时取第一条附尾）；
   - 旧快照的 `headline/points/note` 长格式自动降级渲染，新周次一律写紧凑格式。
 - **检索关键词参考**：中文「AI Coding 实践 / 研发效能 报告 / 代码生成 度量」；英文「AI coding productivity report / agentic coding case study / coding agent release」。
@@ -342,6 +343,7 @@ assert all('releases' in u for u in d['product_updates'].values())
 print('快照校验通过',d['window'])
 EOF
 head -30 reports/latest.md                      # 汇总表4行8列、官方披露块、无内部路径/格式标签
+python3 -c "n=len(open('reports/latest.md').read());assert n<=5000,n;print('MD 字符数',n)"   # ≤ 5000，超限先精简 features/insight/action/industry_briefing 再重跑
 python3 -c "page=open('reports/latest.html').read();assert 'summary-table' in page and 'id=\"features\"' in page and 'type-tag' in page and 'Top 10 动向' in page;print('HTML校验通过')"
 grep -c '（合计与单品分开）\|配套完整报告\|按用户指定\|不反映数据变化情况' reports/latest.md   # 应为 0
 ls reports/archive/$(python3 -c "import json;print(json.load(open('data/latest.json'))['window']['end'])")/   # 该窗口 html+md 均已归档
@@ -354,6 +356,7 @@ git add -A && git commit -m "update: 刷新周报数据至<窗口>窗口" && git
 python3 deploy_report.py    # 可选，发布 https://harness.mise.fun
                             # 上传 reports 目录静态站点：首页 index.html + latest.* + 每期 archive/**/report.{html,md}
                             # 逐轮副本与数据目录不上线；所有待发布文件均过密钥扫描
+                            # latest.md 超过 5000 字符时直接拒发（MD_CHAR_BUDGET）
 ```
 
 commit 信息按当轮实际内容写（数据刷新 / 版式修改 / 逻辑修改 分开描述）。

@@ -3,6 +3,10 @@ from .executive import NAMES, number
 from .metrics import (feature_lines, load_app_types, official_disclosure_groups, ratio_delta,
                       share_ordered_pids, summary_rows, top10_changes)
 
+# Hard cap on reports/latest.md, counted in characters: the Markdown issue is a one-page brief and the
+# HTML report carries the full detail. Enforced by tests and by deploy_report.py before publishing.
+MD_CHAR_BUDGET = 5000
+
 
 def cell(text):
     """Keep editorial and scripted text from breaking out of a Markdown table cell."""

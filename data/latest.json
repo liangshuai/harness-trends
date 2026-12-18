@@ -1,10 +1,10 @@
 {
-  "id": "2026-12-17_20261218T012004Z",
+  "id": "2026-12-17_20261218T133340Z",
   "method_version": "0.1.0",
-  "generated_at": "2026-12-18T01:20:04.874647+00:00",
+  "generated_at": "2026-12-18T13:33:40.317150+00:00",
   "collection_signature": "8d841ee8e638160efd6834bdf8f03f1d5b860024e85b95f6b35431d79bde4be7",
   "settlement_note": "",
-  "npm_mode": "weekly-range",
+  "npm_mode": "daily-sum",
   "refresh_mode": "cached",
   "window": {
     "start": "2026-12-11",
@@ -266,12 +266,40 @@
         {
           "package": "@openai/codex",
           "status": "ok",
-          "total": 33191039,
-          "daily": null,
-          "source": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@openai%2Fcodex",
-          "start": "2026-12-10",
-          "end": "2026-12-16",
-          "basis": "npm周区间聚合"
+          "total": 33097678,
+          "daily": [
+            {
+              "downloads": 5055550,
+              "day": "2026-12-11"
+            },
+            {
+              "downloads": 4137171,
+              "day": "2026-12-12"
+            },
+            {
+              "downloads": 3473802,
+              "day": "2026-12-13"
+            },
+            {
+              "downloads": 5110316,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 5187536,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 5316970,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 4816333,
+              "day": "2026-12-17"
+            }
+          ],
+          "source": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@openai%2Fcodex",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
         }
       ],
       "npm_previous": [
@@ -1629,9 +1657,9 @@
         "publisher_count": 8,
         "identity_note": "User类型且非[bot]账号；不等于已验证自然人。累计全仓提交者，可能含文档贡献；monorepo路径不明者不纳入主计数。"
       },
-      "downloads_current": 33191039,
+      "downloads_current": 33097678,
       "downloads_previous": 29567741,
-      "download_wow": 0.122542266587089,
+      "download_wow": 0.11938473757599533,
       "a_candidate_projection_diagnostic": 6238.999999999999,
       "a_candidate_projection": 1247.392222222222,
       "developer_estimate_status": "publisher_dedup_model_v2_low_confidence",
@@ -1707,9 +1735,9 @@
       "b_index": null,
       "index_gap": null,
       "npm_user_equivalent": {
-        "reference": 4425471.866666666,
-        "low": 719139.1783333335,
-        "high": 14604057.160000002,
+        "reference": 4413023.733333333,
+        "low": 717116.3566666667,
+        "high": 14562978.320000002,
         "method": "周下载 × 人类下载占比 ÷ 重复下载频次 × 月周活系数",
         "evidence": "四家共用人类占比10%/25%/40%、周重复下载6/3/2次、月周活1.3/1.6/2.2；不除以未知渠道覆盖率。仅为下载用户等效情景，非实际渠道MAU或总体人数。",
         "confidence": "低"
@@ -1721,12 +1749,40 @@
         {
           "package": "@anthropic-ai/claude-code",
           "status": "ok",
-          "total": 14771524,
-          "daily": null,
-          "source": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@anthropic-ai%2Fclaude-code",
-          "start": "2026-12-10",
-          "end": "2026-12-16",
-          "basis": "npm周区间聚合"
+          "total": 14983159,
+          "daily": [
+            {
+              "downloads": 1818840,
+              "day": "2026-12-11"
+            },
+            {
+              "downloads": 1606679,
+              "day": "2026-12-12"
+            },
+            {
+              "downloads": 1046316,
+              "day": "2026-12-13"
+            },
+            {
+              "downloads": 2474452,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 2463674,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 3088025,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 2485173,
+              "day": "2026-12-17"
+            }
+          ],
+          "source": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@anthropic-ai%2Fclaude-code",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
         }
       ],
       "npm_previous": [
@@ -5385,9 +5441,9 @@
         "publisher_count": 15,
         "identity_note": "User类型且非[bot]账号；不等于已验证自然人。累计全仓提交者，可能含文档贡献；monorepo路径不明者不纳入主计数。"
       },
-      "downloads_current": 14771524,
+      "downloads_current": 14983159,
       "downloads_previous": 12115117,
-      "download_wow": 0.21926383377065206,
+      "download_wow": 0.23673250534848322,
       "a_candidate_projection_diagnostic": 398800.875,
       "a_candidate_projection": 28563.371099999997,
       "developer_estimate_status": "publisher_dedup_model_v2_low_confidence",
@@ -5404,14 +5460,14 @@
           "scenario": "reference",
           "alpha": 1.0,
           "value": 28563.371099999997,
-          "mau": 4161125.8725700937,
+          "mau": 4175950.8088548784,
           "plugins": 26367.0
         },
         {
           "scenario": "high",
           "alpha": null,
           "value": 52159.19939999999,
-          "mau": 12466777.339708002,
+          "mau": 12555766.913742518,
           "plugins": 39550.5
         }
       ],
@@ -5421,9 +5477,9 @@
       "accounts_per_plugin": 20.166666666666668,
       "scale_estimates": {
         "users": {
-          "reference": 4161125.8725700937,
+          "reference": 4175950.8088548784,
           "low": 1543209.87654321,
-          "high": 12466777.339708002,
+          "high": 12555766.913742518,
           "method": "自身年化收入 ÷ 月度ARPU ÷ 付费活跃占比 × 自身分发趋势",
           "evidence": "2026-02-12官方Code年化收入超过25亿美元，按25亿锚定；月度ARPU40/80/150美元及付费占比为假设，含企业/API折算偏差。基准下载7161631。这是活跃席位等效量，非已验证MAU。",
           "confidence": "低"
@@ -5452,9 +5508,9 @@
       "b_index": null,
       "index_gap": null,
       "npm_user_equivalent": {
-        "reference": 1969536.5333333332,
-        "low": 320049.6866666667,
-        "high": 6499470.560000001,
+        "reference": 1997754.5333333332,
+        "low": 324635.1116666667,
+        "high": 6592589.960000001,
         "method": "周下载 × 人类下载占比 ÷ 重复下载频次 × 月周活系数",
         "evidence": "四家共用人类占比10%/25%/40%、周重复下载6/3/2次、月周活1.3/1.6/2.2；不除以未知渠道覆盖率。仅为下载用户等效情景，非实际渠道MAU或总体人数。",
         "confidence": "低"
@@ -5466,12 +5522,40 @@
         {
           "package": "@deepseek-ai/dsh",
           "status": "ok",
-          "total": 832738,
-          "daily": null,
-          "source": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@deepseek-ai%2Fdsh",
-          "start": "2026-12-10",
-          "end": "2026-12-16",
-          "basis": "npm周区间聚合"
+          "total": 869975,
+          "daily": [
+            {
+              "downloads": 97250,
+              "day": "2026-12-11"
+            },
+            {
+              "downloads": 115839,
+              "day": "2026-12-12"
+            },
+            {
+              "downloads": 118347,
+              "day": "2026-12-13"
+            },
+            {
+              "downloads": 140024,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 138356,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 132716,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 127443,
+              "day": "2026-12-17"
+            }
+          ],
+          "source": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@deepseek-ai%2Fdsh",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
         }
       ],
       "npm_previous": [
@@ -8967,9 +9051,9 @@
         "publisher_count": 8,
         "identity_note": "User类型且非[bot]账号；不等于已验证自然人。累计全仓提交者，可能含文档贡献；monorepo路径不明者不纳入主计数。"
       },
-      "downloads_current": 832738,
+      "downloads_current": 869975,
       "downloads_previous": 708259,
-      "download_wow": 0.17575350260286138,
+      "download_wow": 0.22832890228009806,
       "a_candidate_projection_diagnostic": 535908.0,
       "a_candidate_projection": 33378.80761523046,
       "developer_estimate_status": "publisher_dedup_model_v2_low_confidence",
@@ -9034,9 +9118,9 @@
       "b_index": null,
       "index_gap": null,
       "npm_user_equivalent": {
-        "reference": 111031.73333333334,
-        "low": 18042.65666666667,
-        "high": 366404.72000000003,
+        "reference": 115996.66666666669,
+        "low": 18849.458333333336,
+        "high": 382789.00000000006,
         "method": "周下载 × 人类下载占比 ÷ 重复下载频次 × 月周活系数",
         "evidence": "四家共用人类占比10%/25%/40%、周重复下载6/3/2次、月周活1.3/1.6/2.2；不除以未知渠道覆盖率。仅为下载用户等效情景，非实际渠道MAU或总体人数。",
         "confidence": "低"
@@ -9048,22 +9132,78 @@
         {
           "package": "@earendil-works/pi-coding-agent",
           "status": "ok",
-          "total": 10306553,
-          "daily": null,
-          "source": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@earendil-works%2Fpi-coding-agent",
-          "start": "2026-12-10",
-          "end": "2026-12-16",
-          "basis": "npm周区间聚合"
+          "total": 9852607,
+          "daily": [
+            {
+              "downloads": 1718293,
+              "day": "2026-12-11"
+            },
+            {
+              "downloads": 1104064,
+              "day": "2026-12-12"
+            },
+            {
+              "downloads": 1064973,
+              "day": "2026-12-13"
+            },
+            {
+              "downloads": 1337040,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 1616999,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 1494088,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 1517150,
+              "day": "2026-12-17"
+            }
+          ],
+          "source": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@earendil-works%2Fpi-coding-agent",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
         },
         {
           "package": "@mariozechner/pi-coding-agent",
           "status": "ok",
-          "total": 457050,
-          "daily": null,
-          "source": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@mariozechner%2Fpi-coding-agent",
-          "start": "2026-12-10",
-          "end": "2026-12-16",
-          "basis": "npm周区间聚合"
+          "total": 465257,
+          "daily": [
+            {
+              "downloads": 71727,
+              "day": "2026-12-11"
+            },
+            {
+              "downloads": 34751,
+              "day": "2026-12-12"
+            },
+            {
+              "downloads": 29287,
+              "day": "2026-12-13"
+            },
+            {
+              "downloads": 62257,
+              "day": "2026-12-14"
+            },
+            {
+              "downloads": 82868,
+              "day": "2026-12-15"
+            },
+            {
+              "downloads": 95119,
+              "day": "2026-12-16"
+            },
+            {
+              "downloads": 89248,
+              "day": "2026-12-17"
+            }
+          ],
+          "source": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@mariozechner%2Fpi-coding-agent",
+          "start": "2026-12-11",
+          "end": "2026-12-17"
         }
       ],
       "npm_previous": [
@@ -10603,9 +10743,9 @@
         "publisher_count": 16,
         "identity_note": "User类型且非[bot]账号；不等于已验证自然人。累计全仓提交者，可能含文档贡献；monorepo路径不明者不纳入主计数。"
       },
-      "downloads_current": 10763603,
+      "downloads_current": 10317864,
       "downloads_previous": 10562800,
-      "download_wow": 0.019010394971030298,
+      "download_wow": -0.02318854849093044,
       "a_candidate_projection_diagnostic": 13847.734375,
       "a_candidate_projection": 39,
       "developer_estimate_status": "publisher_dedup_model_v2_low_confidence",
@@ -10615,21 +10755,21 @@
           "scenario": "low",
           "alpha": null,
           "value": 39,
-          "mau": 233211.39833333335,
+          "mau": 223553.72,
           "plugins": 5623
         },
         {
           "scenario": "reference",
           "alpha": 1.0,
           "value": 39,
-          "mau": 1594607.8518518517,
+          "mau": 1528572.4444444445,
           "plugins": 5623
         },
         {
           "scenario": "high",
           "alpha": null,
           "value": 39,
-          "mau": 6765693.314285715,
+          "mau": 6485514.514285715,
           "plugins": 5623
         }
       ],
@@ -10639,9 +10779,9 @@
       "accounts_per_plugin": 7.125,
       "scale_estimates": {
         "users": {
-          "reference": 1594607.8518518517,
-          "low": 233211.39833333335,
-          "high": 6765693.314285715,
+          "reference": 1528572.4444444445,
+          "low": 223553.72,
+          "high": 6485514.514285715,
           "method": "自身下载 × 人类占比 ÷ 重复下载频次 ÷ npm覆盖 × 月周活转换",
           "evidence": "无官方绝对用户锚点；人类下载占比10%–40%、每活跃用户周下载2–6次、npm覆盖70%–100%均为情景假设。",
           "confidence": "低"
@@ -10670,9 +10810,9 @@
       "b_index": null,
       "index_gap": null,
       "npm_user_equivalent": {
-        "reference": 1435147.0666666667,
-        "low": 233211.39833333335,
-        "high": 4735985.32,
+        "reference": 1375715.2000000002,
+        "low": 223553.72,
+        "high": 4539860.16,
         "method": "周下载 × 人类下载占比 ÷ 重复下载频次 × 月周活系数",
         "evidence": "四家共用人类占比10%/25%/40%、周重复下载6/3/2次、月周活1.3/1.6/2.2；不除以未知渠道覆盖率。仅为下载用户等效情景，非实际渠道MAU或总体人数。",
         "confidence": "低"
@@ -15869,7 +16009,7 @@
       "name": "DSH历史披露",
       "as_of": "2026-11-04",
       "source": "https://i.ifeng.com/c/8xp20MhJRe4",
-      "checked_at": "2026-12-18T01:20:36.357009+00:00",
+      "checked_at": "2026-12-18T13:34:25.626641+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "1e41206b437692aa92be146f7c272b0c7d89a21569e0aa6d6d2e04f6931b637f"
@@ -15878,7 +16018,7 @@
       "name": "codex历史校准",
       "as_of": "2026-06-02",
       "source": "https://openai.com/index/codex-for-knowledge-work/",
-      "checked_at": "2026-12-18T01:20:36.361807+00:00",
+      "checked_at": "2026-12-18T13:34:25.658247+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "4317b14dcf44ec9f13f2c432d01c8a9702521ef6983d580d0657935d6f72e41f"
@@ -15887,7 +16027,7 @@
       "name": "claude历史校准",
       "as_of": "2026-02-12",
       "source": "https://www.anthropic.com/news/anthropic-raises-30-billion-series-g-funding-380-billion-post-money-valuation",
-      "checked_at": "2026-12-18T01:20:36.368462+00:00",
+      "checked_at": "2026-12-18T13:34:25.695633+00:00",
       "policy": "保留原披露日期，作为固定历史锚点；重抓来源不等于获得新的运营披露。",
       "status": "source_retrieved",
       "sha256": "cbf4f5f6b30f822a8be81969ec2e3170287036bdbda12279c450c5905004d1bf"
@@ -15906,7 +16046,7 @@
       "as_of": "2026-10-07",
       "source": "https://x.com/thsottiaux/status/2107913674593644711",
       "source_type": "OpenAI团队成员Tibo原帖",
-      "checked_at": "2026-12-18T01:20:36.370749+00:00",
+      "checked_at": "2026-12-18T13:34:25.706901+00:00",
       "status": "source_verified",
       "text": "Day 3/ The big one is GPT-6 in Chat, but today is also a little celebration day with a new high of 40M active users across Codex and ChatGPT Work. Loading a banked reset in everyone's paid accounts. See you again tomorrow! https://t.co/mHSI0PbWfe",
       "author": "Tibo",
@@ -15924,7 +16064,7 @@
       "as_of": "2026-10-07",
       "source": "https://x.com/petergostev/status/2107962371109167223",
       "source_type": "第三方转述，非独立新增用户量",
-      "checked_at": "2026-12-18T01:20:36.371764+00:00",
+      "checked_at": "2026-12-18T13:34:25.707504+00:00",
       "status": "source_verified",
       "text": "Codex & Work reached 40m weekly active users - more or less on trend from the previous milestones. If this trend continues, they will reach c.70m by the end of the year and c.100m by the end of March '27. Hope they have more compute coming. https://t.co/J3YSKuKngc pic.twitter.com/AjgDUZGl6l",
       "author": "Peter Gostev",
@@ -15971,7 +16111,7 @@
   },
   "plugin_rankings": {
     "version": 1,
-    "collected_at": "2026-12-18T01:20:36.401437+00:00",
+    "collected_at": "2026-12-18T13:34:25.910809+00:00",
     "products": {
       "claude": {
         "name": "Claude Code",
@@ -16707,16 +16847,15 @@
     "products": {
       "claude": {
         "features": [
-          "/eval-builder（beta）：用历史 PR 回放检验 /code-review 效果，验证 REVIEW.md 调整是否更准（2.1.347，12-14）",
-          "/code-review --stack：一次评审整条堆叠分支链、发现按分支归类，--comment 时回到各自 PR（2.1.352，12-17）",
-          "MCP 工具参数级权限：可对单个参数写 deny/ask 规则，如 mcp__github__create_pull_request(repo:acme*)（2.1.352）",
-          "pluginRedirects 托管设置：组织可把用户从某插件重定向到自管市场里审核过的副本（2.1.352）"
+          "/eval-builder（beta）：用历史 PR 回放检验 /code-review 与 REVIEW.md 调整效果（2.1.347）",
+          "/code-review --stack：一次评审整条堆叠分支链，发现按分支归位（2.1.352）",
+          "MCP 工具参数级权限：可对单个参数写 deny/ask 规则（2.1.352）"
         ],
         "insight": [
-          "eval-builder 把评审规则当假设：用历史 PR 回放验证规则改动，规则也要过回归评测",
-          "参数级权限与插件重定向：治理从「整个工具」下沉到参数与组织策略层"
+          "评审规则当假设：用历史 PR 回放验证，规则改动也过回归评测",
+          "参数级权限与插件重定向：治理下沉到参数与组织策略层"
         ],
-        "action": "可借鉴 /eval-builder 的历史回放评测与参数级权限规则，底座把评审与规则变更纳入回归评测，并提供工具参数粒度的权限控制与插件重定向治理",
+        "action": "可借鉴历史回放评测与参数级权限，底座把规则变更纳入回归评测、权限做到参数粒度",
         "action_due": "2026-12-30",
         "feature_summary": "网络检索与CHANGELOG.md一致：2.1.347（12-14）/eval-builder（beta）、拒绝rm主目录与整盘的系统级防护、设备管理企业登录；2.1.349（12-16）MCP事件订阅（beta）、内置Claude Platform插件；2.1.352（12-17）/code-review --stack、MCP工具参数级规则、pluginRedirects；2.1.346与2.1.348以OpenTelemetry字段和回归修复为主。第三方（Siberland、社区帖）证实/eval-builder与rm防护，2.1.352暂未见第三方报道。",
         "sources": [
@@ -16727,16 +16866,15 @@
       },
       "codex": {
         "features": [
-          "/goal 与 Persistent 模式：先发目标再发任务，Tab 可在 Agent 休眠时改向当前轮（0.178.0，12-15）",
-          "新会话默认 GPT-6.3 Astra（符合条件且未配置模型的账户），可选「Try in this thread」仅当前线程切换（0.178.0）",
-          "/status 显示月度支出，达支出限额 70% 与 85% 时预警（0.178.0）",
-          "codex exec --json 补齐工具调用、钩子提示与子 Agent 活动事件，并给警告打标便于脚本区分（0.178.0）"
+          "/goal 与 Persistent 模式：先发目标再发任务，Tab 可在休眠时改向（0.178.0，12-15）",
+          "新会话默认 GPT-6.3 Astra，可选仅当前线程切换（0.178.0）",
+          "/status 显示月度支出，达限额 70%/85% 预警（0.178.0）"
         ],
         "insight": [
-          "Persistent 模式：Agent 围绕目标自主工作并在休眠中接受改向，长任务从连续 prompting 转为目标驱动",
-          "支出可见性进 CLI：月度限额预警让 Agent 用量的成本治理前移到工具层"
+          "目标驱动长任务：Agent 围绕目标自主工作，休眠中仍可改向",
+          "支出可见性进 CLI：Agent 用量的成本治理前移到工具层"
         ],
-        "action": "可借鉴 /goal 目标驱动与支出预警，底座支持可休眠、可改向的目标级长任务，并把预算阈值做成运行时提醒",
+        "action": "可借鉴目标驱动与支出预警，底座支持可休眠可改向的长任务并做预算提醒",
         "action_due": "2026-12-31",
         "feature_summary": "网络检索与GitHub Releases一致：0.178.0（12-15）新会话默认GPT-6.3 Astra、/goal与Persistent模式、/status月度支出预警、exec --json补齐事件；第三方（i6eal、xfans、Cedar Global）报道Persistent模式可让Astra围绕一个目标自主工作最长24小时、默认关闭；0.177.0（12-11）Cloud聊天/plugins与托管网关OTel导出，0.179.0（12-17）为界面细节。",
         "sources": [
@@ -16748,16 +16886,15 @@
       },
       "pi": {
         "features": [
-          "GPT-6.3 Astra 上线 openai 与 openai-codex provider（不支持 off 思考档，1.10.0，12-11）",
-          "待就绪命名空间：codemode 脚本不再等 MCP 服务器连上才启动，仅调用其工具时等待（至多 1 分钟）（1.10.0）",
-          "llama.cpp 思考档位读自 chat template（如 Qwen3.8 的 low/medium/xhigh），选档即开思考（1.10.0）",
-          "长转录渲染提速：5 万行一帧约 8ms（原 57ms），非 ASCII 文本换行快约 8 倍（1.10.0）"
+          "GPT-6.3 Astra 上线 openai 与 openai-codex provider（1.10.0，12-11）",
+          "待就绪命名空间：codemode 脚本不再等 MCP 服务器连上才启动（1.10.0）",
+          "llama.cpp 思考档位读自 chat template，选档即开思考（1.10.0）"
         ],
         "insight": [
-          "待就绪命名空间：把「工具还没到」做成一等状态，慢速 MCP 不再阻塞脚本启动",
-          "思考档位交给 chat template 声明：模型自述推理档位，harness 不再硬编码"
+          "待就绪命名空间：「工具还没到」成一等状态，慢速 MCP 不阻塞",
+          "思考档位由模型模板自述：harness 不再硬编码"
         ],
-        "action": "可借鉴待就绪命名空间与模板自述思考档位，底座把延迟就绪的工具做成可等待的一等对象、推理档位由模型元数据驱动",
+        "action": "可借鉴待就绪命名空间，底座把延迟就绪的工具做成可等待的一等对象",
         "action_due": "2026-12-25",
         "feature_summary": "网络检索未发现1.10.0的第三方报道，以pi.dev官方changelog与GitHub Release为准：GPT-6.3 Astra接入、pi.registerPendingNamespace与codemode待就绪命名空间、llama.cpp思考档位读自chat template、长转录渲染优化（5万行一帧约8ms）。",
         "sources": [
@@ -16767,16 +16904,15 @@
       },
       "dsh": {
         "features": [
-          "0.3.0 进入 RC（12-12）：新增 MCP 与 CLI 连接器管理，统一账号授权、按需加载 MCP 工具，可从 Codex 与 Claude Code 导入 MCP 服务器",
-          "侧栏对话（实验性）：/side 从当前会话派生，在右侧栏继续对话，支持重命名、归档与重开（0.3.0-rc.1）",
-          "导入 DeepSeek 会话并提供「聊天模式」：把已登录 DeepSeek 账号的历史对话带入 Harness（0.3.0-alpha.1，12-11）",
-          "待办提醒（默认关闭）：任务清单久未更新时提醒智能体核对进度；对话中可用 @ 引用已安装插件（0.3.0-rc.1）"
+          "0.3.0 进入 RC：新增连接器管理，可从 Codex、Claude Code 导入 MCP 服务器（12-12）",
+          "侧栏对话（实验性）：/side 从当前会话派生并在右侧栏继续（0.3.0-rc.1）",
+          "导入 DeepSeek 会话并提供「聊天模式」（0.3.0-alpha.1，12-11）"
         ],
         "insight": [
-          "从 Codex 与 Claude Code 导入 MCP 配置：迁移成本被产品化，连接器层成为争夺入口",
-          "待办提醒与 @ 引用插件：给 Agent 加上「自我进度核对」与「感知自身扩展」的原语"
+          "MCP 配置跨 Agent 导入：迁移成本被产品化，连接器层成入口",
+          "待办提醒：给 Agent 加「自我进度核对」原语"
         ],
-        "action": "可借鉴 MCP 配置跨 Agent 导入与待办自检提醒，底座提供迁移工具与任务清单的进度自检钩子",
+        "action": "可借鉴 MCP 配置跨 Agent 导入与待办自检，底座提供迁移工具与进度自检钩子",
         "action_due": "2026-12-29",
         "feature_summary": "网络检索与GitHub Release一致：0.3.0-rc.1（12-12，首个候选版）连接器管理（可从Codex和Claude Code导入MCP服务器）、侧栏对话、导入DeepSeek会话、待办提醒、@引用插件，IT之家、搜狐、新浪以「支持QQ、Telegram插件」为头条并提及连接器管理；rc.2至rc.4（12-14至12-17）为修复，alpha.1（12-11）引入DeepSeek会话导入。",
         "sources": [
@@ -16788,63 +16924,63 @@
     },
     "industry_briefing": [
       {
-        "text": "Go团队12-14披露：近三个月CL数量同比翻倍以上，「随意贡献」增至三倍而合入率降至30%；新规要求贡献者自查并理解自己的贡献、AI不得列为共同作者、CL描述须手写摘要；建议开源协作对标",
+        "text": "Go团队12-14披露：近三个月CL同比翻倍以上，「随意贡献」合入率降至30%；新规要求贡献者自查并理解贡献、AI不得列为共同作者；建议开源协作对标",
         "sources": [
           "https://go.dev/blog/llm-era"
         ]
       },
       {
-        "text": "JetBrains 12-16实验：让不同厂商的模型互评代码，有人把关评论是否采纳时，Astra与Fable交叉评审多救回11.1%（同厂商6.3%）；无人把关会改坏更多、净收益为零；建议评审加一道人工过滤",
+        "text": "JetBrains 12-16实验：不同厂商模型互评代码，有人把关时Astra与Fable交叉评审多救回11.1%（同厂商6.3%），无人把关净收益为零；建议评审加人工过滤",
         "sources": [
           "https://blog.jetbrains.com/research/2026/12/multi-code-review/"
         ]
       },
       {
-        "text": "OpenAI官博12-15案例：Meesho用GPT-6.1 Sol与Codex SDK构建mReview，多个Agent分头找缺陷，再由独立Agent沿调用链取证，无代码佐证的发现不进PR，低风险PR由AI放行；建议评审先取证",
+        "text": "OpenAI官博12-15：Meesho用Codex SDK建mReview，多Agent找缺陷，独立Agent沿调用链取证后才写入PR，低风险PR由AI放行；建议评审先取证",
         "sources": [
           "https://openai.com/business/customer-stories/meesho-code-review-codex/"
         ]
       },
       {
-        "text": "实践分享：Oxide 12-14发布技术评审RFD（HN 513分）——产物须为人可读而非只为执行、提交前充分自查以减轻评审负担、评审意见属个人写作不得由LLM生成；建议把自查纳入评审门禁",
+        "text": "实践分享：Oxide技术评审RFD（HN 513分）——产物须为人可读、提交前充分自查、评审意见不得由LLM生成；建议把自查纳入评审门禁",
         "sources": [
           "https://rfd.shared.oxide.computer/rfd/0801"
         ]
       },
       {
-        "text": "GitHub 12-16发布Copilot Evals指南：把技能的职责、好结果的样子与成功标准写成eval，先跑出问题再修技能，并跨模型比较同一技能的表现；建议给底座技能配回归eval",
+        "text": "GitHub 12-16发布Copilot Evals指南：把技能职责、好结果标准写成eval，先跑出问题再修技能，并跨模型比较；建议给底座技能配回归eval",
         "sources": [
           "https://blog.github.com/ai-and-ml/github-copilot/how-to-use-evals-to-make-github-copilot-more-effective/"
         ]
       },
       {
-        "text": "GitHub 12-17提出software factory：把团队标准、检查与评审固化成Agent全天运行的流程，由人定方向、审结果；Copilot Fusion较Claude Code+Opus 5.5 Max成本低58%、能耗低41%",
+        "text": "GitHub 12-17提出software factory：把团队标准、检查与评审固化成Agent全天运行的流程；Copilot Fusion能耗较Claude Code低41%",
         "sources": [
           "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
           "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/"
         ]
       },
       {
-        "text": "JetBrains 12-17发布Rust生态现状：80%的Rust开发者每周使用终端AI Agent（其他开发者73%），59%在工作中用Rust；终端Agent已成主流开发方式，建议默认纳入研发流程设计",
+        "text": "JetBrains 12-17：80%的Rust开发者每周使用终端AI Agent（其他开发者73%）；终端Agent已成主流，建议默认纳入研发流程设计",
         "sources": [
           "https://blog.jetbrains.com/rust/2026/12/17/state-of-rust-2026/"
         ]
       },
       {
-        "text": "OpenAI 12-11发布GPT-6.3 Astra：Terminal-Bench 4.1得67.3%，高于Opus 5.5与Fable 5.2，单任务成本4.40美元约为Fable的十分之一；建议把它纳入编码底座模型评测",
+        "text": "OpenAI 12-11发布GPT-6.3 Astra：Terminal-Bench 4.1得67.3%，单任务成本约为Fable 5.2的十分之一；建议纳入编码底座模型评测",
         "sources": [
           "https://openai.com/index/introducing-gpt-6-3-astra/"
         ]
       },
       {
-        "text": "DeepSeek 12-12开源V4.1-Flash-1214：Requesty实测129个真实Go后端任务解出87.6%，与Sonnet 5.5、GPT-6 Astra并列第4，单任务0.13美元、比前三名便宜7.7到30倍；建议纳入评测",
+        "text": "DeepSeek 12-12开源V4.1-Flash-1214：Requesty实测129个真实Go任务解出87.6%、并列第4，单任务0.13美元；建议纳入评测",
         "sources": [
           "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
           "https://www.requesty.ai/blog/deepseek-v4-1-flash-1214-coding-benchmark"
         ]
       },
       {
-        "text": "JetBrains 12-17发文：Qwen4-35B-A3B可在12GB GPU上以FP8满编码质量运行、上下文达50万token，Junie Local已开放试用；国产模型做本地编码Agent建议实测",
+        "text": "JetBrains 12-17：Qwen4-35B-A3B可在12GB GPU上以FP8满编码质量运行、上下文50万token；国产模型做本地编码Agent建议实测",
         "sources": [
           "https://blog.jetbrains.com/junie/2026/12/qwen4-35b-junie-local/"
         ]
@@ -27445,43 +27581,19 @@
   "requests": [
     {
       "url": "https://api.npmjs.org/downloads/point/2026-12-17/@openai%2Fcodex",
-      "fetched_unix": 1797556805.766479,
+      "fetched_unix": 1797600821.541923,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://api.npmjs.org/downloads/point/2026-12-17/@anthropic-ai%2Fclaude-code",
-      "fetched_unix": 1797556806.653256,
+      "fetched_unix": 1797600822.681481,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-17/@openai%2Fcodex",
-      "fetched_unix": 1797556807.528408,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-17/@anthropic-ai%2Fclaude-code",
-      "fetched_unix": 1797556808.407321,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-16/@openai%2Fcodex",
-      "fetched_unix": 1797556809.2947268,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-16/@anthropic-ai%2Fclaude-code",
-      "fetched_unix": 1797556810.188502,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@openai%2Fcodex",
-      "fetched_unix": 1797556088.6039839,
+      "url": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@openai%2Fcodex",
+      "fetched_unix": 1797600824.400956,
       "status": 200,
       "has_next": false
     },
@@ -27498,44 +27610,8 @@
       "has_next": true
     },
     {
-      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556095.564616,
-      "status": 404,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/marmbiz/humanizer-de/main/.codex-plugin/plugin.json",
       "fetched_unix": 1797556095.614209,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Devin-AXIS/jev-dsh-decision/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556095.55408,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/vinta/hal-9000/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556095.5344121,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/smnandre/symfony-ux-skills/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556095.555176,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556095.572891,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.563533,
       "status": 200,
       "has_next": false
     },
@@ -27546,8 +27622,32 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/marmbiz/humanizer-de/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.595576,
+      "url": "https://raw.githubusercontent.com/vinta/hal-9000/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556095.5344121,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/songyb111-gachon/codex-auto-resume-windows/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556095.572891,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556095.564616,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Devin-AXIS/jev-dsh-decision/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556095.55408,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smnandre/symfony-ux-skills/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556095.555176,
       "status": 200,
       "has_next": false
     },
@@ -27558,20 +27658,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/vinta/hal-9000/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.504728,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Devin-AXIS/jev-dsh-decision/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.525428,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/smnandre/symfony-ux-skills/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.518582,
+      "url": "https://raw.githubusercontent.com/marmbiz/humanizer-de/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.595576,
       "status": 200,
       "has_next": false
     },
@@ -27582,9 +27670,27 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556097.445643,
+      "url": "https://raw.githubusercontent.com/ZSeven-W/codex-openpencil/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.563533,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/vinta/hal-9000/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.504728,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ethanplusai/codex-on-crack/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.526415,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/smnandre/symfony-ux-skills/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.518582,
+      "status": 200,
       "has_next": false
     },
     {
@@ -27594,14 +27700,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556097.501396,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/Devin-AXIS/jev-dsh-decision/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556096.525428,
+      "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556097.499886,
+      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556097.445643,
       "status": 404,
       "has_next": false
     },
@@ -27612,9 +27718,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Adamchanadam/tinfu/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556097.692061,
+      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556097.499886,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556097.501396,
+      "status": 200,
       "has_next": false
     },
     {
@@ -27630,32 +27742,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556098.500454,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556098.4702342,
+      "url": "https://raw.githubusercontent.com/Adamchanadam/tinfu/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556097.692061,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556098.402067,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Adamchanadam/tinfu/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556098.8106618,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/groovesheet/groovesheet-plugins/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556099.35588,
+      "url": "https://raw.githubusercontent.com/omagents/omagents/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556097.970281,
       "status": 404,
       "has_next": false
     },
@@ -27666,8 +27760,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ethanplusai/codex-on-crack/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556096.526415,
+      "url": "https://raw.githubusercontent.com/RooAGI/Membrick/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556098.402067,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/forsonny/deep-discovery/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556098.500454,
       "status": 200,
       "has_next": false
     },
@@ -27678,8 +27778,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/omagents/omagents/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556097.970281,
+      "url": "https://raw.githubusercontent.com/AMAP-ML/LongHorizon-Harness/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556098.4702342,
       "status": 404,
       "has_next": false
     },
@@ -27687,6 +27787,36 @@
       "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.agents/plugins/marketplace.json",
       "fetched_unix": 1797556098.685844,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Adamchanadam/tinfu/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556098.8106618,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/omagents/omagents/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556098.9142468,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/plugins/worker-rights-cn/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556099.709602,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556099.645022,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/groovesheet/groovesheet-plugins/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556099.35588,
+      "status": 404,
       "has_next": false
     },
     {
@@ -27702,32 +27832,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/groovesheet/groovesheet-plugins/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556100.506337,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/90le/worker-rights-cn/main/plugins/worker-rights-cn/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556099.709602,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/omagents/omagents/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556098.9142468,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/shigella520/MindTrain/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556099.475623,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556099.645022,
+      "url": "https://raw.githubusercontent.com/serpro69/agentstakk/master/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556099.8604019,
       "status": 404,
       "has_next": false
     },
@@ -27738,8 +27844,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/serpro69/agentstakk/master/.codex-plugin/plugin.json",
-      "fetched_unix": 1797556099.8604019,
+      "url": "https://raw.githubusercontent.com/shigella520/MindTrain/main/.codex-plugin/plugin.json",
+      "fetched_unix": 1797556099.475623,
       "status": 404,
       "has_next": false
     },
@@ -27750,26 +27856,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556100.441758,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556100.9594371,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/shigella520/MindTrain/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556100.525354,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556100.5931442,
+      "status": 404,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/petekp/inbox/main/.codex-plugin/plugin.json",
       "fetched_unix": 1797556100.6406631,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/groovesheet/groovesheet-plugins/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556100.506337,
       "status": 404,
       "has_next": false
     },
@@ -27780,9 +27880,21 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/callstackincubator/mobile-dev/main/.agents/plugins/marketplace.json",
-      "fetched_unix": 1797556100.5931442,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/arbiterForge/codeArbiter/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556100.9594371,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/jordan-gibbs/hyperresearch/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556100.441758,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shigella520/MindTrain/main/.agents/plugins/marketplace.json",
+      "fetched_unix": 1797556100.525354,
+      "status": 200,
       "has_next": false
     },
     {
@@ -27840,8 +27952,8 @@
       "has_next": false
     },
     {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@anthropic-ai%2Fclaude-code",
-      "fetched_unix": 1797556113.209141,
+      "url": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@anthropic-ai%2Fclaude-code",
+      "fetched_unix": 1797600825.5633469,
       "status": 200,
       "has_next": false
     },
@@ -27858,26 +27970,14 @@
       "has_next": true
     },
     {
-      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.255324,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556120.253143,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0562298,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0884311,
+      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.255324,
       "status": 200,
       "has_next": false
     },
@@ -27888,42 +27988,6 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556121.247388,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0198998,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.255324,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556121.226741,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.216516,
-      "status": 404,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/Sunghwan0112/spritecast/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556120.253143,
       "status": 200,
@@ -27936,26 +28000,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0759811,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0198998,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556121.247388,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556121.266334,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0884311,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556121.0519109,
+      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556121.226741,
       "status": 200,
       "has_next": false
     },
@@ -27966,8 +28024,50 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556121.207503,
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0884311,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/patch-gg/anymove/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.255324,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0759811,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/galleonlabs/hypergrok-trading-desk/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0562298,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556121.266334,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.216516,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/documentation-standards/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556122.153882,
       "status": 200,
       "has_next": false
     },
@@ -27978,27 +28078,15 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556121.0519109,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556122.0121112,
       "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556122.1796741,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556123.019604,
-      "status": 200,
       "has_next": false
     },
     {
@@ -28008,9 +28096,69 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/zenstory-ai/video-recap-skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0884311,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.0759811,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556122.1796741,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556121.207503,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556122.971305,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556123.019604,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/code-documentation/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556123.140074,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556122.395382,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556121.959616,
+      "status": 200,
       "has_next": false
     },
     {
@@ -28026,51 +28174,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556122.971305,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rehan-remade/universal-modder/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556121.959616,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/documentation-standards/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556122.153882,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
+      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556122.242545,
       "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/alexeyw/lot-map/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.0759811,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556123.810396,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556123.219376,
-      "status": 200,
       "has_next": false
     },
     {
@@ -28080,27 +28186,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/plugin/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556124.181088,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556122.242545,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/code-documentation/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556123.140074,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556120.032335,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Paradigm-Study/claude-share/main/plugin/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556124.181088,
+      "status": 200,
       "has_next": false
     },
     {
@@ -28110,26 +28204,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/finder/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556124.799946,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/plugins/xactions/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556124.3711119,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
       "fetched_unix": 1797556120.032335,
       "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/statusline/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556124.21559,
+      "url": "https://raw.githubusercontent.com/nirholas/XActions/main/plugins/xactions/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556124.3711119,
       "status": 200,
       "has_next": false
     },
@@ -28140,20 +28222,26 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556123.810396,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/.claude-plugin/marketplace.json",
       "fetched_unix": 1797556123.226819,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/team/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556123.219376,
+      "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.162925,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
       "status": 404,
       "has_next": false
     },
@@ -28164,32 +28252,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/cth9191/animate/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.1747131,
-      "status": 404,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/thedotmack/claude-mem/main/.claude-plugin/marketplace.json",
       "fetched_unix": 1797556123.208222,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.18498,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556124.920461,
       "status": 200,
       "has_next": false
     },
@@ -28200,38 +28264,32 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/karanb192/awesome-claude-code-mods/main/finder/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556124.799946,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.162925,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556124.920461,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/zenbu-labs/terminal-browser/main/claude-code-plugin/.claude-plugin/plugin.json",
       "fetched_unix": 1797556124.208228,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556126.113416,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556120.032335,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/cth9191/animate/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556126.140683,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/commands/trading-ideas/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.880955,
       "status": 200,
       "has_next": false
     },
@@ -28242,20 +28300,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.350837,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556126.243333,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/operating-kit/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556126.070126,
+      "url": "https://raw.githubusercontent.com/brianlee0113/hire-your-mck/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556126.113416,
       "status": 200,
       "has_next": false
     },
@@ -28266,9 +28312,33 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.787603,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/operating-kit/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556126.070126,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/rsmdt/the-startup/main/plugins/statusline/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556124.21559,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/quant-sentiment-ai/claude-equity-research/main/commands/trading-ideas/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.880955,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
       "has_next": false
     },
     {
@@ -28278,8 +28348,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/cth9191/animate/main/plugins/animate/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556127.0894809,
+      "url": "https://raw.githubusercontent.com/wondelai/skills/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556120.032335,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556126.243333,
       "status": 200,
       "has_next": false
     },
@@ -28290,14 +28366,32 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556126.2838242,
+      "url": "https://raw.githubusercontent.com/cth9191/animate/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.1747131,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.350837,
+      "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/backend-development/.claude-plugin/plugin.json",
       "fetched_unix": 1797556127.02707,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.787603,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.18498,
       "status": 200,
       "has_next": false
     },
@@ -28308,14 +28402,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556126.7552981,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556127.2082088,
+      "status": 404,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ayghri/i-have-adhd/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556126.8330722,
+      "url": "https://raw.githubusercontent.com/hex/claude-council/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556126.2838242,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/cth9191/animate/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556126.140683,
       "status": 200,
       "has_next": false
     },
@@ -28326,20 +28426,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556127.2082088,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556125.787603,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/frontend-mobile-development/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556127.996323,
+      "url": "https://raw.githubusercontent.com/ayghri/i-have-adhd/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556126.8330722,
       "status": 200,
       "has_next": false
     },
@@ -28350,9 +28438,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556128.25234,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556126.7552981,
+      "status": 200,
       "has_next": false
     },
     {
@@ -28362,8 +28450,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/.claude-plugin/marketplace.json",
-      "fetched_unix": 1797556128.879377,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/frontend-mobile-development/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556127.996323,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/coldteadotai/abide/master/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556128.25234,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/OpenOSINT/OpenOSINT/main/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556125.787603,
       "status": 200,
       "has_next": false
     },
@@ -28374,8 +28474,20 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/cth9191/animate/main/plugins/animate/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556127.0894809,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/full-stack-orchestration/.claude-plugin/plugin.json",
       "fetched_unix": 1797556129.174206,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/.claude-plugin/marketplace.json",
+      "fetched_unix": 1797556128.879377,
       "status": 200,
       "has_next": false
     },
@@ -28386,20 +28498,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context-memory/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556129.86972,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/unit-testing/.claude-plugin/plugin.json",
       "fetched_unix": 1797556130.1537988,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/documentation-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556130.856961,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context-memory/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556129.86972,
       "status": 200,
       "has_next": false
     },
@@ -28410,14 +28516,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/lyra/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556131.839444,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/documentation-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556130.856961,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/code-refactoring/.claude-plugin/plugin.json",
       "fetched_unix": 1797556132.0463428,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/lyra/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556131.839444,
       "status": 200,
       "has_next": false
     },
@@ -28470,20 +28582,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/llm-finetuning/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556136.838142,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/refractor/.claude-plugin/plugin.json",
       "fetched_unix": 1797556138.120636,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/agent-orchestration/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556138.0282571,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/llm-finetuning/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556136.838142,
       "status": 200,
       "has_next": false
     },
@@ -28494,8 +28600,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/context-management/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556138.994678,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/agent-orchestration/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556138.0282571,
       "status": 200,
       "has_next": false
     },
@@ -28506,14 +28612,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/machine-learning-ops/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556139.9427352,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/context-management/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556138.994678,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/audit/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556141.517113,
+      "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/machine-learning-ops/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556139.9427352,
       "status": 200,
       "has_next": false
     },
@@ -28524,8 +28630,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/plan/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556142.4895859,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/audit/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556141.517113,
       "status": 200,
       "has_next": false
     },
@@ -28536,8 +28642,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/claude-desktop-extension/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556143.705172,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/plan/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556142.4895859,
       "status": 200,
       "has_next": false
     },
@@ -28548,8 +28654,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/optimize/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556144.668255,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/claude-desktop-extension/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556143.705172,
       "status": 200,
       "has_next": false
     },
@@ -28560,8 +28666,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/commit/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556145.860054,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/optimize/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556144.668255,
       "status": 200,
       "has_next": false
     },
@@ -28572,8 +28678,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/explore/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556146.868906,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/commit/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556145.860054,
       "status": 200,
       "has_next": false
     },
@@ -28584,8 +28690,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/generate-api-docs/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556148.069082,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/explore/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556146.868906,
       "status": 200,
       "has_next": false
     },
@@ -28596,8 +28702,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debug-session/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556149.049574,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/generate-api-docs/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556148.069082,
       "status": 200,
       "has_next": false
     },
@@ -28608,8 +28714,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/test-file/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556151.494434,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debug-session/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556149.049574,
       "status": 200,
       "has_next": false
     },
@@ -28620,14 +28726,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/double-check/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556152.49743,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/test-file/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556151.494434,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/cicd-automation/.claude-plugin/plugin.json",
       "fetched_unix": 1797556151.221052,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/double-check/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556152.49743,
       "status": 200,
       "has_next": false
     },
@@ -28644,20 +28756,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-review/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556154.6748328,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/database-cloud-optimization/.claude-plugin/plugin.json",
       "fetched_unix": 1797556153.178112,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-branch-name/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556155.664227,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-review/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556154.6748328,
       "status": 200,
       "has_next": false
     },
@@ -28668,8 +28774,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556156.864511,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/update-branch-name/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556155.664227,
       "status": 200,
       "has_next": false
     },
@@ -28680,8 +28786,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/discuss/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556158.4311318,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analyze-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556156.864511,
       "status": 200,
       "has_next": false
     },
@@ -28692,8 +28798,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-fix/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556159.4119139,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/discuss/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556158.4311318,
       "status": 200,
       "has_next": false
     },
@@ -28704,20 +28810,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/openapi-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556160.3880472,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/database-design/.claude-plugin/plugin.json",
       "fetched_unix": 1797556158.458465,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pr/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556161.398685,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/bug-fix/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556159.4119139,
       "status": 200,
       "has_next": false
     },
@@ -28728,8 +28828,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pull-request/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556162.747454,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/openapi-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556160.3880472,
       "status": 200,
       "has_next": false
     },
@@ -28740,8 +28840,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-github-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556163.938897,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pr/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556161.398685,
       "status": 200,
       "has_next": false
     },
@@ -28752,8 +28852,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-issue/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556164.8968031,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/create-pull-request/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556162.747454,
       "status": 200,
       "has_next": false
     },
@@ -28764,8 +28864,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-pr/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556166.068253,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-github-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556163.938897,
       "status": 200,
       "has_next": false
     },
@@ -28776,8 +28876,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/husky/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556167.035655,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-issue/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556164.8968031,
       "status": 200,
       "has_next": false
     },
@@ -28788,9 +28888,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/2-commit-fast/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556168.19795,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/fix-pr/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556166.068253,
+      "status": 200,
       "has_next": false
     },
     {
@@ -28800,8 +28900,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-issue-resolve/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556169.389505,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/husky/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556167.035655,
       "status": 200,
       "has_next": false
     },
@@ -28812,9 +28912,9 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/github-issue-fix/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556170.370595,
-      "status": 200,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/2-commit-fast/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556168.19795,
+      "status": 404,
       "has_next": false
     },
     {
@@ -28824,20 +28924,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/accessibility-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556171.315315,
-      "status": 404,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/pr-issue-resolve/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556169.389505,
+      "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/seo-technical-optimization/.claude-plugin/plugin.json",
       "fetched_unix": 1797556169.843879,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556173.549066,
       "status": 200,
       "has_next": false
     },
@@ -28848,9 +28942,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-ethics-governance-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556174.544815,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/github-issue-fix/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556170.370595,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/accessibility-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556171.315315,
+      "status": 404,
       "has_next": false
     },
     {
@@ -28860,8 +28960,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analytics-reporter/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556175.554424,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556173.549066,
       "status": 200,
       "has_next": false
     },
@@ -28872,8 +28972,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/angelos-symbo/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556176.5330088,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ai-ethics-governance-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556174.544815,
       "status": 200,
       "has_next": false
     },
@@ -28884,8 +28984,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-integration-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556177.742017,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/analytics-reporter/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556175.554424,
       "status": 200,
       "has_next": false
     },
@@ -28896,8 +28996,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-tester/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556179.765391,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/angelos-symbo/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556176.5330088,
       "status": 200,
       "has_next": false
     },
@@ -28908,14 +29008,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/app-store-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556180.93293,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/b2b-project-shipper/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556181.9285161,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-integration-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556177.742017,
       "status": 200,
       "has_next": false
     },
@@ -28926,20 +29020,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/backend-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556182.9053109,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/before-you-build/.claude-plugin/plugin.json",
       "fetched_unix": 1797556178.461209,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/brand-guardian/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556184.052486,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/api-tester/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556179.765391,
       "status": 200,
       "has_next": false
     },
@@ -28950,8 +29038,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ceo-quality-controller-agent/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556185.237895,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/app-store-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556180.93293,
       "status": 200,
       "has_next": false
     },
@@ -28962,8 +29050,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/changelog-generator/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556186.2335281,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/b2b-project-shipper/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556181.9285161,
       "status": 200,
       "has_next": false
     },
@@ -28974,8 +29062,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556187.2058072,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/backend-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556182.9053109,
       "status": 200,
       "has_next": false
     },
@@ -28986,8 +29074,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-reviewer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556188.186624,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/brand-guardian/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556184.052486,
       "status": 200,
       "has_next": false
     },
@@ -28998,8 +29086,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/codebase-documenter/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556189.158259,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/ceo-quality-controller-agent/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556185.237895,
       "status": 200,
       "has_next": false
     },
@@ -29010,8 +29098,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/compliance-automation-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556190.123422,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/changelog-generator/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556186.2335281,
       "status": 200,
       "has_next": false
     },
@@ -29022,8 +29110,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/content-creator/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556191.1107252,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556187.2058072,
       "status": 200,
       "has_next": false
     },
@@ -29034,8 +29122,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context7-docs-fetcher/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556192.091952,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/code-reviewer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556188.186624,
       "status": 200,
       "has_next": false
     },
@@ -29046,8 +29134,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/customer-success-manager/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556193.238827,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/codebase-documenter/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556189.158259,
       "status": 200,
       "has_next": false
     },
@@ -29058,8 +29146,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-privacy-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556194.218901,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/compliance-automation-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556190.123422,
       "status": 200,
       "has_next": false
     },
@@ -29070,8 +29158,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-scientist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556195.188415,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/content-creator/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556191.1107252,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/context7-docs-fetcher/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556192.091952,
       "status": 200,
       "has_next": false
     },
@@ -29082,8 +29176,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/database-performance-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556196.371148,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/customer-success-manager/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556193.238827,
       "status": 200,
       "has_next": false
     },
@@ -29094,20 +29188,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debugger/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556197.3403,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/jvm-languages/.claude-plugin/plugin.json",
       "fetched_unix": 1797556193.303265,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/deployment-engineer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556198.3041751,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-privacy-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556194.218901,
       "status": 200,
       "has_next": false
     },
@@ -29118,8 +29206,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/desktop-app-dev/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556199.509472,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/data-scientist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556195.188415,
       "status": 200,
       "has_next": false
     },
@@ -29130,8 +29218,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/devops-automator/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556200.502351,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/database-performance-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556196.371148,
       "status": 200,
       "has_next": false
     },
@@ -29142,8 +29230,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-integrator-architect/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556201.713397,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/debugger/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556197.3403,
       "status": 200,
       "has_next": false
     },
@@ -29154,8 +29242,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-onboarding-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556202.69404,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/deployment-engineer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556198.3041751,
       "status": 200,
       "has_next": false
     },
@@ -29166,8 +29254,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-security-reviewer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556203.734097,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/desktop-app-dev/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556199.509472,
       "status": 200,
       "has_next": false
     },
@@ -29178,8 +29266,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/experiment-tracker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556204.7429051,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/devops-automator/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556200.502351,
       "status": 200,
       "has_next": false
     },
@@ -29190,8 +29278,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/feedback-synthesizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556205.710251,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-integrator-architect/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556201.713397,
       "status": 200,
       "has_next": false
     },
@@ -29202,20 +29290,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/finance-tracker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556206.6817439,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/conductor/.claude-plugin/plugin.json",
       "fetched_unix": 1797556202.397902,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/flutter-mobile-app-dev/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556207.6448052,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-onboarding-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556202.69404,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/enterprise-security-reviewer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556203.734097,
       "status": 200,
       "has_next": false
     },
@@ -29226,8 +29314,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/frontend-developer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556208.632447,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/experiment-tracker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556204.7429051,
       "status": 200,
       "has_next": false
     },
@@ -29238,8 +29326,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/growth-hacker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556209.638589,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/feedback-synthesizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556205.710251,
       "status": 200,
       "has_next": false
     },
@@ -29250,8 +29338,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/infrastructure-maintainer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556210.6336231,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/finance-tracker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556206.6817439,
       "status": 200,
       "has_next": false
     },
@@ -29262,8 +29350,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/instagram-curator/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556211.6131089,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/flutter-mobile-app-dev/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556207.6448052,
       "status": 200,
       "has_next": false
     },
@@ -29274,8 +29362,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/joker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556212.643195,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/frontend-developer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556208.632447,
       "status": 200,
       "has_next": false
     },
@@ -29286,8 +29374,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-advisor/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556213.641788,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/growth-hacker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556209.638589,
       "status": 200,
       "has_next": false
     },
@@ -29298,8 +29386,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-compliance-checker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556214.6533709,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/infrastructure-maintainer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556210.6336231,
       "status": 200,
       "has_next": false
     },
@@ -29310,20 +29398,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-app-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556215.634609,
-      "status": 200,
-      "has_next": false
-    },
-    {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/signed-audit-trails/.claude-plugin/plugin.json",
       "fetched_unix": 1797556211.389977,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-ux-optimizer/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556216.599417,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/instagram-curator/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556211.6131089,
       "status": 200,
       "has_next": false
     },
@@ -29334,8 +29416,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/model-context-protocol-mcp-expert/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556217.562568,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/joker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556212.643195,
       "status": 200,
       "has_next": false
     },
@@ -29346,8 +29428,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/monitoring-observability-specialist/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556218.541599,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-advisor/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556213.641788,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/legal-compliance-checker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556214.6533709,
       "status": 200,
       "has_next": false
     },
@@ -29358,8 +29446,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/n8n-workflow-builder/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556219.523814,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-app-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556215.634609,
       "status": 200,
       "has_next": false
     },
@@ -29370,8 +29458,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/onomastophes/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556220.5519621,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/mobile-ux-optimizer/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556216.599417,
       "status": 200,
       "has_next": false
     },
@@ -29382,14 +29470,38 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/performance-benchmarker/.claude-plugin/plugin.json",
-      "fetched_unix": 1797556221.533736,
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/model-context-protocol-mcp-expert/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556217.562568,
       "status": 200,
       "has_next": false
     },
     {
       "url": "https://raw.githubusercontent.com/wshobson/agents/main/plugins/motion-design/.claude-plugin/plugin.json",
       "fetched_unix": 1797556217.3477912,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/monitoring-observability-specialist/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556218.541599,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/n8n-workflow-builder/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556219.523814,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/onomastophes/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556220.5519621,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccplugins/awesome-claude-code-plugins/main/plugins/performance-benchmarker/.claude-plugin/plugin.json",
+      "fetched_unix": 1797556221.533736,
       "status": 200,
       "has_next": false
     },
@@ -29832,8 +29944,8 @@
       "has_next": true
     },
     {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@deepseek-ai%2Fdsh",
-      "fetched_unix": 1797556298.6434612,
+      "url": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@deepseek-ai%2Fdsh",
+      "fetched_unix": 1797600826.714284,
       "status": 200,
       "has_next": false
     },
@@ -29856,27 +29968,9 @@
       "has_next": true
     },
     {
-      "url": "https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/main/package.json",
-      "fetched_unix": 1797556306.55013,
+      "url": "https://raw.githubusercontent.com/sixtysevenlf/dsh-blender-plugin/main/package.json",
+      "fetched_unix": 1797556306.8115141,
       "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Devin-AXIS/deepseek-design/main/package.json",
-      "fetched_unix": 1797556306.813799,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/foryourhealth111-pixel/Vibe-Skills/main/package.json",
-      "fetched_unix": 1797556306.759402,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/strukto-ai/mirage/main/package.json",
-      "fetched_unix": 1797556306.58408,
-      "status": 404,
       "has_next": false
     },
     {
@@ -29892,8 +29986,20 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/sixtysevenlf/dsh-blender-plugin/main/package.json",
-      "fetched_unix": 1797556306.8115141,
+      "url": "https://raw.githubusercontent.com/strukto-ai/mirage/main/package.json",
+      "fetched_unix": 1797556306.58408,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/foryourhealth111-pixel/Vibe-Skills/main/package.json",
+      "fetched_unix": 1797556306.759402,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/freestylefly/awesome-gpt-image-2/main/package.json",
+      "fetched_unix": 1797556306.55013,
       "status": 200,
       "has_next": false
     },
@@ -29904,44 +30010,14 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/Devin-AXIS/deepseek-design/main/package.json",
+      "fetched_unix": 1797556306.813799,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/alchaincyf/nuwa-skill/main/package.json",
       "fetched_unix": 1797556307.481029,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Tencent/BrowserSkill/main/package.json",
-      "fetched_unix": 1797556307.7164311,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/main/package.json",
-      "fetched_unix": 1797556307.6675289,
-      "status": 404,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/package.json",
-      "fetched_unix": 1797556307.767217,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/xmanrui/dsh-im/main/package.json",
-      "fetched_unix": 1797556307.526099,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Ebony-Vinyl/dsh-our-free-model/main/package.json",
-      "fetched_unix": 1797556307.756099,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/ADWMC/helm-d/main/package.json",
-      "fetched_unix": 1797556308.897526,
       "status": 200,
       "has_next": false
     },
@@ -29952,9 +30028,33 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/yikart/AiToEarn/main/package.json",
-      "fetched_unix": 1797556308.447816,
+      "url": "https://raw.githubusercontent.com/Ebony-Vinyl/dsh-our-free-model/main/package.json",
+      "fetched_unix": 1797556307.756099,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/xmanrui/dsh-im/main/package.json",
+      "fetched_unix": 1797556307.526099,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/main/package.json",
+      "fetched_unix": 1797556307.767217,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Small-tailqwq/dsh-deep-whale/main/package.json",
+      "fetched_unix": 1797556307.6675289,
       "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/ADWMC/helm-d/main/package.json",
+      "fetched_unix": 1797556308.897526,
+      "status": 200,
       "has_next": false
     },
     {
@@ -29964,14 +30064,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/shaobeichen/dsh-pocket/main/package.json",
-      "fetched_unix": 1797556309.1306188,
+      "url": "https://raw.githubusercontent.com/Tencent/BrowserSkill/main/package.json",
+      "fetched_unix": 1797556307.7164311,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Fei-Craft/DS-Bot/main/package.json",
-      "fetched_unix": 1797556308.859165,
+      "url": "https://raw.githubusercontent.com/yikart/AiToEarn/main/package.json",
+      "fetched_unix": 1797556308.447816,
       "status": 404,
       "has_next": false
     },
@@ -29991,6 +30091,18 @@
       "url": "https://raw.githubusercontent.com/oneclickvirt/ecs/master/package.json",
       "fetched_unix": 1797556308.751827,
       "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/shaobeichen/dsh-pocket/main/package.json",
+      "fetched_unix": 1797556309.1306188,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Fei-Craft/DS-Bot/main/package.json",
+      "fetched_unix": 1797556308.859165,
+      "status": 404,
       "has_next": false
     },
     {
@@ -30042,8 +30154,8 @@
       "has_next": false
     },
     {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@earendil-works%2Fpi-coding-agent",
-      "fetched_unix": 1797556320.6968472,
+      "url": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@earendil-works%2Fpi-coding-agent",
+      "fetched_unix": 1797600827.796252,
       "status": 200,
       "has_next": false
     },
@@ -30054,8 +30166,8 @@
       "has_next": false
     },
     {
-      "url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@mariozechner%2Fpi-coding-agent",
-      "fetched_unix": 1797556323.056635,
+      "url": "https://api.npmjs.org/downloads/range/2026-12-11:2026-12-17/@mariozechner%2Fpi-coding-agent",
+      "fetched_unix": 1797600828.9605498,
       "status": 200,
       "has_next": false
     },
@@ -30072,8 +30184,14 @@
       "has_next": true
     },
     {
-      "url": "https://raw.githubusercontent.com/minuque/pi-cc-extensions/main/package.json",
-      "fetched_unix": 1797556329.7731998,
+      "url": "https://raw.githubusercontent.com/imrj05/orbit/main/package.json",
+      "fetched_unix": 1797556329.938754,
+      "status": 404,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/fitchmultz/pi-agent-browser-native/main/package.json",
+      "fetched_unix": 1797556329.790348,
       "status": 200,
       "has_next": false
     },
@@ -30084,21 +30202,15 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/Suge8/firecode/main/package.json",
-      "fetched_unix": 1797556329.905134,
+      "url": "https://raw.githubusercontent.com/boadij/pi-herdsman/main/package.json",
+      "fetched_unix": 1797556329.8033621,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/fitchmultz/pi-agent-browser-native/main/package.json",
-      "fetched_unix": 1797556329.790348,
+      "url": "https://raw.githubusercontent.com/minuque/pi-cc-extensions/main/package.json",
+      "fetched_unix": 1797556329.7731998,
       "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/imrj05/orbit/main/package.json",
-      "fetched_unix": 1797556329.938754,
-      "status": 404,
       "has_next": false
     },
     {
@@ -30120,8 +30232,8 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/boadij/pi-herdsman/main/package.json",
-      "fetched_unix": 1797556329.8033621,
+      "url": "https://raw.githubusercontent.com/Suge8/firecode/main/package.json",
+      "fetched_unix": 1797556329.905134,
       "status": 200,
       "has_next": false
     },
@@ -30144,20 +30256,14 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/package.json",
+      "fetched_unix": 1797556330.9437382,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/trefeon/pi-freeflow/main/package.json",
       "fetched_unix": 1797556330.81934,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/nicobailon/pi-better/main/package.json",
-      "fetched_unix": 1797556330.9658802,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/iamaamir/pi-bifrost/main/package.json",
-      "fetched_unix": 1797556331.889468,
       "status": 200,
       "has_next": false
     },
@@ -30174,8 +30280,14 @@
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/keli-wen/agy-staff/master/package.json",
-      "fetched_unix": 1797556330.9437382,
+      "url": "https://raw.githubusercontent.com/nicobailon/pi-better/main/package.json",
+      "fetched_unix": 1797556330.9658802,
+      "status": 200,
+      "has_next": false
+    },
+    {
+      "url": "https://raw.githubusercontent.com/diegopetrucci/the-last-harness/main/package.json",
+      "fetched_unix": 1797556332.0186582,
       "status": 200,
       "has_next": false
     },
@@ -30186,14 +30298,20 @@
       "has_next": false
     },
     {
+      "url": "https://raw.githubusercontent.com/iamaamir/pi-bifrost/main/package.json",
+      "fetched_unix": 1797556331.889468,
+      "status": 200,
+      "has_next": false
+    },
+    {
       "url": "https://raw.githubusercontent.com/dodo-reach/pi-clarify/main/package.json",
       "fetched_unix": 1797556331.935435,
       "status": 200,
       "has_next": false
     },
     {
-      "url": "https://raw.githubusercontent.com/diegopetrucci/the-last-harness/main/package.json",
-      "fetched_unix": 1797556332.0186582,
+      "url": "https://raw.githubusercontent.com/Xichun123/pi-cometix-footer/main/package.json",
+      "fetched_unix": 1797556332.118777,
       "status": 200,
       "has_next": false
     },
@@ -30206,12 +30324,6 @@
     {
       "url": "https://raw.githubusercontent.com/carderne/pi-nvim/main/package.json",
       "fetched_unix": 1797556331.9532568,
-      "status": 200,
-      "has_next": false
-    },
-    {
-      "url": "https://raw.githubusercontent.com/Xichun123/pi-cometix-footer/main/package.json",
-      "fetched_unix": 1797556332.118777,
       "status": 200,
       "has_next": false
     },

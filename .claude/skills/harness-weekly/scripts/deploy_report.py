@@ -6,6 +6,8 @@ from pathlib import Path
 import shutil
 import subprocess
 
+from harness_trends.markdown_report import MD_CHAR_BUDGET
+
 ROOT=Path(__file__).resolve().parent
 SITE=ROOT/'site'
 REPORTS=ROOT/'reports'
@@ -36,6 +38,10 @@ def prepare():
         raise RuntimeError('首页校验失败（缺少标题或期数表），停止发布')
     if '<h1>AI Harness 市场观察周报</h1>' not in latest:
         raise RuntimeError('报告标题校验失败，停止发布')
+    # The Markdown issue is a one-page brief: an over-budget draft never goes live.
+    md_latest=bodies.get(REPORTS/'latest.md','')
+    if len(md_latest) > MD_CHAR_BUDGET:
+        raise RuntimeError(f'latest.md 共 {len(md_latest)} 字符，超过 {MD_CHAR_BUDGET} 上限，停止发布；精简编辑内容后重渲染')
     # Check all literal dotenv values without printing any of them.
     env=ROOT/'.env'
     if env.exists():
