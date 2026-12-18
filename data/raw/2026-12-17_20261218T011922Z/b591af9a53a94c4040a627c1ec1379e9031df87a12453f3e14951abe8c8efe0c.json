@@ -1,0 +1,1 @@
+{"url": "https://api.npmjs.org/downloads/point/2026-12-10:2026-12-16/@openai%2Fcodex", "fetched_unix": 1797556088.6039839, "status": 200, "body": "{\"downloads\":33191039,\"start\":\"2026-12-10\",\"end\":\"2026-12-16\",\"package\":\"@openai/codex\"}", "has_next": false, "last_page": null}

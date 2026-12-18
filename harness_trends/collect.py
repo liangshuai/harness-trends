@@ -17,6 +17,28 @@ class FetchError(Exception):
     pass
 
 
+# Third-party pages sometimes carry credential-shaped strings (a marketplace listing's sample code, for
+# instance). Public responses stay archived, but a token that looks like a usable key is blanked first;
+# the match keeps a short prefix so the surrounding text stays readable.
+SECRET_PATTERNS = (
+    ('zpka', r'zpka_[A-Za-z0-9_\-]{16,}'),                          # Zuplo
+    ('sk', r'sk-(?:ant-|or-v1-|proj-)?[A-Za-z0-9_\-]{20,}'),        # OpenAI / OpenRouter / Anthropic
+    ('github_pat', r'github_pat_[A-Za-z0-9_]{20,}'), ('gh', r'gh[pousr]_[A-Za-z0-9]{20,}'),  # GitHub
+    ('AKIA', r'AKIA[0-9A-Z]{16}'), ('AIza', r'AIza[0-9A-Za-z_\-]{35}'),  # AWS / Google
+    ('xox', r'xox[baprs]-[A-Za-z0-9\-]{16,}'), ('npm', r'npm_[A-Za-z0-9]{36}'),
+    ('hf', r'hf_[A-Za-z0-9]{24,}'),                                 # Slack / npm / Hugging Face
+    ('sk_live', r'sk_live_[A-Za-z0-9]{16,}'),                       # Stripe
+)
+_SECRET_RE = re.compile('|'.join('(?P<%s>%s)' % (name, pattern) for name, pattern in SECRET_PATTERNS))
+
+
+def redact_secrets(text):
+    """Blank credential-shaped tokens in an archived response body; non-strings pass through."""
+    if not isinstance(text, str) or not text:
+        return text
+    return _SECRET_RE.sub(lambda match: '[REDACTED ' + match.lastgroup + ']', text)
+
+
 class Client:
     """Read-only client. Persist public responses, never request credentials."""
 
@@ -41,6 +63,8 @@ class Client:
             cached=self.memory[url]
         elif path.exists():
             cached = json.loads(path.read_text())
+        if cached:
+            cached = self._scrub(key, cached)
         if cached and (self.offline or (not fresh and (url in self.memory or time.time() - cached['fetched_unix'] < self.cache_seconds))):
             self._save(key, cached)
             if cached['status'] != 200:
@@ -58,7 +82,7 @@ class Client:
             headers['Authorization'] = 'Bearer ' + token
         try:
             with urlopen(Request(url, headers=headers), timeout=18) as response:
-                body = response.read().decode('utf-8', 'replace')
+                body = redact_secrets(response.read().decode('utf-8', 'replace'))
                 link = response.headers.get('Link', '')
                 # GitHub pagination: the rel="last" page number of a per_page=1 request is the exact list length.
                 last = re.search(r'[?&]page=(\d+)>;\s*rel="last"', link)
@@ -88,6 +112,15 @@ class Client:
         with self.lock:
             self.memory[envelope['url']]=envelope
             self.events.append({k: envelope[k] for k in ['url', 'fetched_unix', 'status', 'has_next']})
+
+    def _scrub(self, key, envelope):
+        """Archived copies never keep credential-shaped tokens; a cache written before this rule is rewritten in place."""
+        body = redact_secrets(envelope.get('body'))
+        if body == envelope.get('body'):
+            return envelope
+        envelope = {**envelope, 'body': body}
+        (self.cache / (key + '.json')).write_text(json.dumps(envelope, ensure_ascii=False))
+        return envelope
 
     def json(self, url, **kwargs):
         try:
